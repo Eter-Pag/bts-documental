@@ -4,6 +4,7 @@ import { TransitionSeries, springTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
 import { slide } from "@remotion/transitions/slide";
 import { BackgroundFX } from "./components/BackgroundFX";
+import { ClipPiP } from "./components/ClipPiP";
 import { ChapterSplash } from "./components/ChapterSplash";
 import { LowerThird } from "./components/LowerThird";
 import { Captions } from "./components/Captions";
@@ -27,27 +28,13 @@ const SegmentoPlaceholder: React.FC<{
 }> = ({ capitulo, etiqueta, capa }) => (
   <AbsoluteFill>
     <BackgroundFX intensidad={0.8} />
-    <div
-      style={{
-        position: "absolute",
-        inset: 0,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        fontFamily: FONT,
-        color: COLORS.muted,
-        fontSize: 34,
-        fontWeight: 700,
-        textAlign: "center",
-        padding: "0 240px",
-      }}
-    >
-      Clip pendiente: {etiqueta} · capa: {capa}
-    </div>
+    {/* Formato PiP por defecto: clip al 64 % sobre fondo propio.
+        Al descargar los clips se pasa src={staticFile(`clips/${archivo}`)}. */}
+    <ClipPiP etiqueta={etiqueta} credito={capitulo.anio} color={capitulo.color} />
     <div style={{ position: "absolute", left: 64, bottom: 64 }}>
       <Sequence from={10} layout="none">
         <LowerThird
-          nombre={etiqueta}
+          nombre={capa}
           rol={`Capítulo ${capitulo.numero} · ${capitulo.titulo}`}
           color={capitulo.color}
         />

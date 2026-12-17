@@ -31,7 +31,7 @@ jobs:
       - name: Render en 2K nativo (1920x1080 x 4/3 = 2560x1440)
         run: >
           npx remotion render BtsDocumental out/video.mp4
-          --scale=1.3333333333333333
+          --scale=1.3333333333333333 --gl=angle
 
       # El artefacto se sube JUSTO despues de su render: si un paso posterior
       # falla, el video ya quedo guardado.
