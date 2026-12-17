@@ -1,0 +1,41 @@
+bloque	segmento	buscar	momento	prioridad	capa_grafica
+01-gancho	estadio lleno BTS gira 2026	BTS ARIRANG tour stadium crowd 2026	concierto reciente, multitud	1	DataCounter 24.000 → millones
+01-gancho	debut 2013 No More Dream	BTS No More Dream debut stage 2013	actuación debut	1	Timeline 2013→2026
+01-gancho	ONU RM discurso	RM UN speech 2018 Speak Yourself	discurso ONU	1	TiltCard3D foto ONU
+02-origenes	Bang Si-hyuk Big Hit	Bang Si-hyuk Big Hit office	foto/productor	2	LowerThird Bang Si-hyuk
+02-origenes	RM rapero underground	RM predebut underground rap	vídeo predebut	1	ficha RM
+02-origenes	dormitorio entrenamiento	BTS predebut dorm practice dance	práctica predebut	1	contador 15 h/día
+02-origenes	debut M Countdown	BTS debut M Countdown No More Dream 2013	debut TV	1	ChapterSplash 2013
+03-etapa-escolar	No More Dream MV	BTS No More Dream MV official	MV oficial	1	ficha ventas 24.441
+03-etapa-escolar	Boy In Luv MV	BTS Boy In Luv MV official	MV etapa escolar	1	Timeline 2013-2014
+03-etapa-escolar	fans redes sociales	BTS fans ARMY early fan meeting	fans tempranos	1	emoji 💜
+04-hyyh	I Need U MV	BTS I Need U MV official	MV oficial	1	ficha 5 may 2015
+04-hyyh	primera victoria The Show	BTS first win The Show I Need U 2015	victoria programa musical	1	ding + emoji 🏆
+04-hyyh	Run MV	BTS Run MV official	MV oficial	1	parallax
+05-wings	Blood Sweat & Tears MV	BTS Blood Sweat & Tears MV official	MV oficial	1	contador 1.000.000
+05-wings	Daesang Melon 2016	BTS Melon Music Awards 2016 Album of the Year	entrega Daesang	1	impacto + trofeo
+05-wings	MAMA 2016 Artist of the Year	BTS MAMA 2016 Artist of the Year speech	discurso MAMA	1	LowerThird
+06-love-yourself-1	DNA MV	BTS DNA MV official	MV oficial	1	ficha Hot 100 n.º 67
+06-love-yourself-1	MIC Drop remix actuación	BTS MIC Drop Steve Aoki performance	actuación	1	contador n.º 28
+06-love-yourself-1	Fake Love MV	BTS Fake Love MV official	MV oficial	1	ficha Billboard 200 n.º 1
+07-love-yourself-2	discurso ONU RM	BTS RM speech United Nations 2018 full	discurso completo	1	texto cinético «Speak Yourself»
+07-love-yourself-2	Citi Field concierto	BTS Citi Field concert 2018	concierto estadio	1	contador <10 min sold out
+07-love-yourself-2	Boy With Luv MV	BTS Boy With Luv MV official Halsey	MV oficial	1	ficha récord Beatles
+08-map-of-the-soul	Rose Bowl concierto	BTS Rose Bowl concert 2019	concierto estadio	1	contador 113.040
+08-map-of-the-soul	Wembley concierto	BTS Wembley concert 2019	concierto estadio	1	contador 114.583
+08-map-of-the-soul	ON MV / MOTS7	BTS ON MV official	MV oficial	1	contador 3.378.633
+09-dynamite	Dynamite MV	BTS Dynamite MV official	MV oficial	1	ficha n.º 1 Hot 100
+09-dynamite	Butter actuación	BTS Butter performance TV show	actuación	1	contador 10 semanas
+09-dynamite	ONU 2021 Permission to Dance	BTS Permission to Dance UN 2021 performance	actuación ONU	1	TiltCard3D
+10-grammy-y-pausa	Grammy actuación Butter	BTS Grammy 2022 Butter performance	actuación Grammy	1	ficha 5 nominaciones
+10-grammy-y-pausa	Yet To Come MV	BTS Yet To Come MV official	MV oficial	1	tono pausa
+10-grammy-y-pausa	alistamiento Jin	Jin military enlistment December 2022	alistamiento	1	Timeline servicio
+11-servicio-y-solistas	Jimin Like Crazy	Jimin Like Crazy performance	actuación solista	1	ficha n.º 1 Hot 100
+11-servicio-y-solistas	Jung Kook Seven	Jung Kook Seven performance	actuación solista	1	ficha n.º 1 Hot 100
+11-servicio-y-solistas	bajas militares 2025	BTS members military discharge June 2025	bajas 2025	1	contador 7/7
+12-regreso-arirang	comeback Arirang 2026	BTS ARIRANG comeback 2026 SWIM MV	MV/actuación 2026	1	contador 4.170.000
+12-regreso-arirang	Gwanghwamun concierto	BTS Gwanghwamun comeback live March 2026	concierto Seúl	1	ficha Netflix
+12-regreso-arirang	gira estadios 2026	BTS ARIRANG world tour stadium 2026	gira 2026	1	mapa de gira
+13-cierre	ARMY multitud	BTS ARMY stadium crowd lightsticks	multitud ARMY	1	emoji 💜
+13-cierre	montaje eras	BTS evolution 2013 to 2026 montage official	evolución	1	Timeline completa
+13-cierre	concierto final multitud	BTS concert ending ARMY ocean	cierre concierto	1	texto cinético final

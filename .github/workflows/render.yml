@@ -1,0 +1,59 @@
+name: Render Documental BTS
+
+on:
+  workflow_dispatch:
+    inputs:
+      etiqueta:
+        description: "Etiqueta del render (ej. bts-v1)"
+        required: true
+        default: "bts-v1"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Preparar navegador de Remotion
+        run: npx remotion browser ensure
+
+      - name: Render en 2K nativo (1920x1080 x 4/3 = 2560x1440)
+        run: >
+          npx remotion render BtsDocumental out/video.mp4
+          --scale=1.3333333333333333
+
+      # El artefacto se sube JUSTO despues de su render: si un paso posterior
+      # falla, el video ya quedo guardado.
+      - name: Subir video renderizado
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.etiqueta }}
+          path: out/video.mp4
+          retention-days: 14
+
+      - name: Verificar render (ffprobe + fotogramas)
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -show_entries format=duration,size -of default=noprint_wrappers=1 out/video.mp4
+          mkdir -p verificacion
+          ffmpeg -y -ss 30 -i out/video.mp4 -frames:v 1 verificacion/fotograma-30s.jpg
+          ffmpeg -y -ss 300 -i out/video.mp4 -frames:v 1 verificacion/fotograma-300s.jpg
+          ffmpeg -y -ss 600 -i out/video.mp4 -frames:v 1 verificacion/fotograma-600s.jpg
+
+      - name: Subir verificacion
+        uses: actions/upload-artifact@v4
+        with:
+          name: verificacion-${{ inputs.etiqueta }}
+          path: verificacion/
+          retention-days: 14
