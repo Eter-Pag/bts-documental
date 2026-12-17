@@ -1,0 +1,5856 @@
+{
+ "01-gancho": [
+  {
+   "t": "En",
+   "inicio": 0.0
+  },
+  {
+   "t": "2013,",
+   "inicio": 0.2
+  },
+  {
+   "t": "siete",
+   "inicio": 1.2
+  },
+  {
+   "t": "chicos",
+   "inicio": 1.5
+  },
+  {
+   "t": "de",
+   "inicio": 1.86
+  },
+  {
+   "t": "una",
+   "inicio": 2.06
+  },
+  {
+   "t": "agencia",
+   "inicio": 2.2
+  },
+  {
+   "t": "pequeña",
+   "inicio": 2.56
+  },
+  {
+   "t": "vendieron",
+   "inicio": 3.04
+  },
+  {
+   "t": "apenas",
+   "inicio": 3.42
+  },
+  {
+   "t": "veinticuatro",
+   "inicio": 3.68
+  },
+  {
+   "t": "mil",
+   "inicio": 4.34
+  },
+  {
+   "t": "copias",
+   "inicio": 4.84
+  },
+  {
+   "t": "de",
+   "inicio": 5.34
+  },
+  {
+   "t": "su",
+   "inicio": 5.5
+  },
+  {
+   "t": "primer",
+   "inicio": 5.64
+  },
+  {
+   "t": "álbum.",
+   "inicio": 5.88
+  },
+  {
+   "t": "Trece",
+   "inicio": 6.7
+  },
+  {
+   "t": "años",
+   "inicio": 7.04
+  },
+  {
+   "t": "después,",
+   "inicio": 7.26
+  },
+  {
+   "t": "llenan",
+   "inicio": 7.66
+  },
+  {
+   "t": "estadios",
+   "inicio": 8.28
+  },
+  {
+   "t": "en",
+   "inicio": 8.76
+  },
+  {
+   "t": "cinco",
+   "inicio": 9.0
+  },
+  {
+   "t": "continentes,",
+   "inicio": 9.36
+  },
+  {
+   "t": "han",
+   "inicio": 10.4
+  },
+  {
+   "t": "liderado",
+   "inicio": 10.52
+  },
+  {
+   "t": "la",
+   "inicio": 10.9
+  },
+  {
+   "t": "lista",
+   "inicio": 11.04
+  },
+  {
+   "t": "de",
+   "inicio": 11.24
+  },
+  {
+   "t": "canciones",
+   "inicio": 11.42
+  },
+  {
+   "t": "más",
+   "inicio": 11.8
+  },
+  {
+   "t": "importante",
+   "inicio": 12.16
+  },
+  {
+   "t": "de",
+   "inicio": 12.72
+  },
+  {
+   "t": "Estados",
+   "inicio": 12.98
+  },
+  {
+   "t": "Unidos",
+   "inicio": 13.2
+  },
+  {
+   "t": "siete",
+   "inicio": 13.62
+  },
+  {
+   "t": "veces",
+   "inicio": 14.12
+  },
+  {
+   "t": "y",
+   "inicio": 14.6
+  },
+  {
+   "t": "acaban",
+   "inicio": 15.0
+  },
+  {
+   "t": "de",
+   "inicio": 15.34
+  },
+  {
+   "t": "regresar",
+   "inicio": 15.44
+  },
+  {
+   "t": "del",
+   "inicio": 15.86
+  },
+  {
+   "t": "servicio",
+   "inicio": 16.02
+  },
+  {
+   "t": "militar",
+   "inicio": 16.36
+  },
+  {
+   "t": "con",
+   "inicio": 16.82
+  },
+  {
+   "t": "el",
+   "inicio": 17.1
+  },
+  {
+   "t": "álbum",
+   "inicio": 17.22
+  },
+  {
+   "t": "más",
+   "inicio": 17.46
+  },
+  {
+   "t": "vendido",
+   "inicio": 17.84
+  },
+  {
+   "t": "de",
+   "inicio": 18.34
+  },
+  {
+   "t": "su",
+   "inicio": 18.48
+  },
+  {
+   "t": "carrera.",
+   "inicio": 18.62
+  },
+  {
+   "t": "Esta",
+   "inicio": 19.5
+  },
+  {
+   "t": "es",
+   "inicio": 19.8
+  },
+  {
+   "t": "la",
+   "inicio": 19.96
+  },
+  {
+   "t": "historia",
+   "inicio": 20.06
+  },
+  {
+   "t": "completa",
+   "inicio": 20.34
+  },
+  {
+   "t": "de",
+   "inicio": 20.9
+  },
+  {
+   "t": "BTS:",
+   "inicio": 21.16
+  },
+  {
+   "t": "cómo",
+   "inicio": 22.14
+  },
+  {
+   "t": "un",
+   "inicio": 22.38
+  },
+  {
+   "t": "grupo",
+   "inicio": 22.56
+  },
+  {
+   "t": "que",
+   "inicio": 22.74
+  },
+  {
+   "t": "casi",
+   "inicio": 22.98
+  },
+  {
+   "t": "nadie",
+   "inicio": 23.28
+  },
+  {
+   "t": "conocía",
+   "inicio": 23.64
+  },
+  {
+   "t": "cambió",
+   "inicio": 24.24
+  },
+  {
+   "t": "para",
+   "inicio": 24.76
+  },
+  {
+   "t": "siempre",
+   "inicio": 24.94
+  },
+  {
+   "t": "la",
+   "inicio": 25.4
+  },
+  {
+   "t": "música",
+   "inicio": 25.62
+  },
+  {
+   "t": "pop.",
+   "inicio": 26.02
+  },
+  {
+   "t": "Prepárate,",
+   "inicio": 26.4
+  },
+  {
+   "t": "porque",
+   "inicio": 27.54
+  },
+  {
+   "t": "el",
+   "inicio": 27.74
+  },
+  {
+   "t": "camino",
+   "inicio": 27.94
+  },
+  {
+   "t": "no",
+   "inicio": 28.18
+  },
+  {
+   "t": "fue",
+   "inicio": 28.52
+  },
+  {
+   "t": "nada",
+   "inicio": 28.74
+  },
+  {
+   "t": "fácil:",
+   "inicio": 29.14
+  },
+  {
+   "t": "hubo",
+   "inicio": 29.86
+  },
+  {
+   "t": "años",
+   "inicio": 30.14
+  },
+  {
+   "t": "de",
+   "inicio": 30.36
+  },
+  {
+   "t": "dormitorios",
+   "inicio": 30.56
+  },
+  {
+   "t": "compartidos,",
+   "inicio": 31.08
+  },
+  {
+   "t": "ventas",
+   "inicio": 32.16
+  },
+  {
+   "t": "mínimas",
+   "inicio": 32.52
+  },
+  {
+   "t": "y",
+   "inicio": 33.0
+  },
+  {
+   "t": "una",
+   "inicio": 33.34
+  },
+  {
+   "t": "industria",
+   "inicio": 33.5
+  },
+  {
+   "t": "que",
+   "inicio": 33.92
+  },
+  {
+   "t": "no",
+   "inicio": 34.1
+  },
+  {
+   "t": "les",
+   "inicio": 34.32
+  },
+  {
+   "t": "abría",
+   "inicio": 34.5
+  },
+  {
+   "t": "la",
+   "inicio": 34.8
+  },
+  {
+   "t": "puerta.",
+   "inicio": 34.96
+  },
+  {
+   "t": "Empezamos",
+   "inicio": 35.72
+  },
+  {
+   "t": "por",
+   "inicio": 36.24
+  },
+  {
+   "t": "el",
+   "inicio": 36.54
+  },
+  {
+   "t": "principio.",
+   "inicio": 36.64
+  }
+ ],
+ "02-origenes": [
+  {
+   "t": "La",
+   "inicio": 37.5
+  },
+  {
+   "t": "historia",
+   "inicio": 37.58
+  },
+  {
+   "t": "arranca",
+   "inicio": 37.88
+  },
+  {
+   "t": "en",
+   "inicio": 38.4
+  },
+  {
+   "t": "2010,",
+   "inicio": 38.54
+  },
+  {
+   "t": "en",
+   "inicio": 39.62
+  },
+  {
+   "t": "Seúl.",
+   "inicio": 39.72
+  },
+  {
+   "t": "Bang",
+   "inicio": 40.54
+  },
+  {
+   "t": "Si-hyuk,",
+   "inicio": 40.86
+  },
+  {
+   "t": "productor",
+   "inicio": 41.66
+  },
+  {
+   "t": "y",
+   "inicio": 42.06
+  },
+  {
+   "t": "fundador",
+   "inicio": 42.2
+  },
+  {
+   "t": "de",
+   "inicio": 42.6
+  },
+  {
+   "t": "Big",
+   "inicio": 42.8
+  },
+  {
+   "t": "Hit",
+   "inicio": 43.04
+  },
+  {
+   "t": "Entertainment,",
+   "inicio": 43.28
+  },
+  {
+   "t": "una",
+   "inicio": 44.3
+  },
+  {
+   "t": "agencia",
+   "inicio": 44.46
+  },
+  {
+   "t": "pequeña",
+   "inicio": 44.8
+  },
+  {
+   "t": "sin",
+   "inicio": 45.22
+  },
+  {
+   "t": "el",
+   "inicio": 45.52
+  },
+  {
+   "t": "músculo",
+   "inicio": 45.64
+  },
+  {
+   "t": "de",
+   "inicio": 46.04
+  },
+  {
+   "t": "las",
+   "inicio": 46.16
+  },
+  {
+   "t": "tres",
+   "inicio": 46.32
+  },
+  {
+   "t": "gigantes",
+   "inicio": 46.54
+  },
+  {
+   "t": "del",
+   "inicio": 47.06
+  },
+  {
+   "t": "K-pop,",
+   "inicio": 47.28
+  },
+  {
+   "t": "decidió",
+   "inicio": 48.02
+  },
+  {
+   "t": "crear",
+   "inicio": 48.38
+  },
+  {
+   "t": "un",
+   "inicio": 48.6
+  },
+  {
+   "t": "grupo",
+   "inicio": 48.8
+  },
+  {
+   "t": "alrededor",
+   "inicio": 49.0
+  },
+  {
+   "t": "de",
+   "inicio": 49.26
+  },
+  {
+   "t": "un",
+   "inicio": 49.74
+  },
+  {
+   "t": "rapero",
+   "inicio": 49.86
+  },
+  {
+   "t": "underground",
+   "inicio": 50.2
+  },
+  {
+   "t": "adolescente:",
+   "inicio": 50.8
+  },
+  {
+   "t": "Kim",
+   "inicio": 51.82
+  },
+  {
+   "t": "Nam-joon,",
+   "inicio": 52.08
+  },
+  {
+   "t": "hoy",
+   "inicio": 53.0
+  },
+  {
+   "t": "RM.",
+   "inicio": 53.2
+  },
+  {
+   "t": "Durante",
+   "inicio": 54.44
+  },
+  {
+   "t": "tres",
+   "inicio": 54.76
+  },
+  {
+   "t": "años",
+   "inicio": 55.02
+  },
+  {
+   "t": "fue",
+   "inicio": 55.32
+  },
+  {
+   "t": "reuniendo",
+   "inicio": 55.58
+  },
+  {
+   "t": "a",
+   "inicio": 56.08
+  },
+  {
+   "t": "los",
+   "inicio": 56.18
+  },
+  {
+   "t": "demás:",
+   "inicio": 56.3
+  },
+  {
+   "t": "Jin,",
+   "inicio": 56.94
+  },
+  {
+   "t": "Suga,",
+   "inicio": 57.66
+  },
+  {
+   "t": "j-hope,",
+   "inicio": 58.42
+  },
+  {
+   "t": "Jimin,",
+   "inicio": 59.18
+  },
+  {
+   "t": "V",
+   "inicio": 59.88
+  },
+  {
+   "t": "y",
+   "inicio": 60.1
+  },
+  {
+   "t": "Jung",
+   "inicio": 60.5
+  },
+  {
+   "t": "Kook.",
+   "inicio": 61.0
+  },
+  {
+   "t": "Siete",
+   "inicio": 61.5
+  },
+  {
+   "t": "chicos",
+   "inicio": 61.8
+  },
+  {
+   "t": "de",
+   "inicio": 62.16
+  },
+  {
+   "t": "distintas",
+   "inicio": 62.36
+  },
+  {
+   "t": "ciudades",
+   "inicio": 62.9
+  },
+  {
+   "t": "de",
+   "inicio": 63.24
+  },
+  {
+   "t": "Corea",
+   "inicio": 63.42
+  },
+  {
+   "t": "que",
+   "inicio": 63.78
+  },
+  {
+   "t": "vivían",
+   "inicio": 63.96
+  },
+  {
+   "t": "juntos",
+   "inicio": 64.3
+  },
+  {
+   "t": "en",
+   "inicio": 64.66
+  },
+  {
+   "t": "un",
+   "inicio": 64.9
+  },
+  {
+   "t": "dormitorio,",
+   "inicio": 65.02
+  },
+  {
+   "t": "entrenando",
+   "inicio": 65.78
+  },
+  {
+   "t": "hasta",
+   "inicio": 66.38
+  },
+  {
+   "t": "quince",
+   "inicio": 66.58
+  },
+  {
+   "t": "horas",
+   "inicio": 66.98
+  },
+  {
+   "t": "al",
+   "inicio": 67.34
+  },
+  {
+   "t": "día:",
+   "inicio": 67.56
+  },
+  {
+   "t": "canto,",
+   "inicio": 68.06
+  },
+  {
+   "t": "baile,",
+   "inicio": 68.92
+  },
+  {
+   "t": "rap",
+   "inicio": 69.62
+  },
+  {
+   "t": "y",
+   "inicio": 69.76
+  },
+  {
+   "t": "presencia",
+   "inicio": 70.1
+  },
+  {
+   "t": "escénica.",
+   "inicio": 70.6
+  },
+  {
+   "t": "El",
+   "inicio": 71.68
+  },
+  {
+   "t": "12",
+   "inicio": 71.84
+  },
+  {
+   "t": "de",
+   "inicio": 72.04
+  },
+  {
+   "t": "junio",
+   "inicio": 72.2
+  },
+  {
+   "t": "de",
+   "inicio": 72.52
+  },
+  {
+   "t": "2013",
+   "inicio": 72.62
+  },
+  {
+   "t": "publicaron",
+   "inicio": 73.18
+  },
+  {
+   "t": "su",
+   "inicio": 73.88
+  },
+  {
+   "t": "primer",
+   "inicio": 74.06
+  },
+  {
+   "t": "álbum,",
+   "inicio": 74.38
+  },
+  {
+   "t": "2",
+   "inicio": 75.1
+  },
+  {
+   "t": "Cool",
+   "inicio": 75.3
+  },
+  {
+   "t": "4",
+   "inicio": 75.68
+  },
+  {
+   "t": "Skool,",
+   "inicio": 75.96
+  },
+  {
+   "t": "con",
+   "inicio": 76.6
+  },
+  {
+   "t": "la",
+   "inicio": 76.7
+  },
+  {
+   "t": "canción",
+   "inicio": 76.84
+  },
+  {
+   "t": "No",
+   "inicio": 77.18
+  },
+  {
+   "t": "More",
+   "inicio": 77.66
+  },
+  {
+   "t": "Dream,",
+   "inicio": 77.92
+  },
+  {
+   "t": "y",
+   "inicio": 78.6
+  },
+  {
+   "t": "al",
+   "inicio": 78.68
+  },
+  {
+   "t": "día",
+   "inicio": 78.82
+  },
+  {
+   "t": "siguiente",
+   "inicio": 78.94
+  },
+  {
+   "t": "debutaron",
+   "inicio": 79.32
+  },
+  {
+   "t": "en",
+   "inicio": 80.2
+  },
+  {
+   "t": "televisión.",
+   "inicio": 80.36
+  },
+  {
+   "t": "Su",
+   "inicio": 81.24
+  },
+  {
+   "t": "nombre:",
+   "inicio": 81.38
+  },
+  {
+   "t": "BTS.",
+   "inicio": 82.1
+  }
+ ],
+ "03-etapa-escolar": [
+  {
+   "t": "Los",
+   "inicio": 82.96
+  },
+  {
+   "t": "inicios",
+   "inicio": 83.28
+  },
+  {
+   "t": "fueron",
+   "inicio": 83.68
+  },
+  {
+   "t": "humildes.",
+   "inicio": 84.02
+  },
+  {
+   "t": "Su",
+   "inicio": 84.96
+  },
+  {
+   "t": "trilogía",
+   "inicio": 85.1
+  },
+  {
+   "t": "escolar,",
+   "inicio": 85.56
+  },
+  {
+   "t": "entre",
+   "inicio": 86.18
+  },
+  {
+   "t": "2013",
+   "inicio": 86.42
+  },
+  {
+   "t": "y",
+   "inicio": 86.8
+  },
+  {
+   "t": "2014,",
+   "inicio": 87.22
+  },
+  {
+   "t": "hablaba",
+   "inicio": 88.3
+  },
+  {
+   "t": "de",
+   "inicio": 88.62
+  },
+  {
+   "t": "la",
+   "inicio": 88.74
+  },
+  {
+   "t": "presión",
+   "inicio": 88.84
+  },
+  {
+   "t": "por",
+   "inicio": 89.24
+  },
+  {
+   "t": "las",
+   "inicio": 89.44
+  },
+  {
+   "t": "notas",
+   "inicio": 89.62
+  },
+  {
+   "t": "y",
+   "inicio": 90.04
+  },
+  {
+   "t": "de",
+   "inicio": 90.2
+  },
+  {
+   "t": "los",
+   "inicio": 90.3
+  },
+  {
+   "t": "sueños",
+   "inicio": 90.42
+  },
+  {
+   "t": "aplastados",
+   "inicio": 90.72
+  },
+  {
+   "t": "por",
+   "inicio": 91.48
+  },
+  {
+   "t": "el",
+   "inicio": 91.68
+  },
+  {
+   "t": "sistema",
+   "inicio": 91.8
+  },
+  {
+   "t": "educativo,",
+   "inicio": 92.12
+  },
+  {
+   "t": "un",
+   "inicio": 93.08
+  },
+  {
+   "t": "mensaje",
+   "inicio": 93.22
+  },
+  {
+   "t": "con",
+   "inicio": 93.58
+  },
+  {
+   "t": "el",
+   "inicio": 93.8
+  },
+  {
+   "t": "que",
+   "inicio": 93.9
+  },
+  {
+   "t": "muchos",
+   "inicio": 94.02
+  },
+  {
+   "t": "jóvenes",
+   "inicio": 94.34
+  },
+  {
+   "t": "coreanos",
+   "inicio": 94.76
+  },
+  {
+   "t": "se",
+   "inicio": 95.2
+  },
+  {
+   "t": "identificaron.",
+   "inicio": 95.36
+  },
+  {
+   "t": "Pero",
+   "inicio": 96.48
+  },
+  {
+   "t": "las",
+   "inicio": 96.66
+  },
+  {
+   "t": "ventas",
+   "inicio": 96.84
+  },
+  {
+   "t": "eran",
+   "inicio": 97.18
+  },
+  {
+   "t": "modestas:",
+   "inicio": 97.38
+  },
+  {
+   "t": "unas",
+   "inicio": 98.36
+  },
+  {
+   "t": "veinticuatro",
+   "inicio": 98.56
+  },
+  {
+   "t": "mil",
+   "inicio": 98.92
+  },
+  {
+   "t": "copias",
+   "inicio": 99.42
+  },
+  {
+   "t": "el",
+   "inicio": 99.74
+  },
+  {
+   "t": "primer",
+   "inicio": 99.9
+  },
+  {
+   "t": "año,",
+   "inicio": 100.12
+  },
+  {
+   "t": "treinta",
+   "inicio": 100.76
+  },
+  {
+   "t": "y",
+   "inicio": 101.1
+  },
+  {
+   "t": "cuatro",
+   "inicio": 101.38
+  },
+  {
+   "t": "mil",
+   "inicio": 101.52
+  },
+  {
+   "t": "el",
+   "inicio": 101.66
+  },
+  {
+   "t": "segundo.",
+   "inicio": 101.84
+  },
+  {
+   "t": "Competían",
+   "inicio": 102.7
+  },
+  {
+   "t": "contra",
+   "inicio": 103.2
+  },
+  {
+   "t": "grupos",
+   "inicio": 103.48
+  },
+  {
+   "t": "de",
+   "inicio": 103.76
+  },
+  {
+   "t": "agencias",
+   "inicio": 103.96
+  },
+  {
+   "t": "con",
+   "inicio": 104.32
+  },
+  {
+   "t": "presupuestos",
+   "inicio": 104.6
+  },
+  {
+   "t": "enormes,",
+   "inicio": 105.12
+  },
+  {
+   "t": "y",
+   "inicio": 106.16
+  },
+  {
+   "t": "BTS",
+   "inicio": 106.28
+  },
+  {
+   "t": "no",
+   "inicio": 106.62
+  },
+  {
+   "t": "tenía",
+   "inicio": 107.04
+  },
+  {
+   "t": "ni",
+   "inicio": 107.3
+  },
+  {
+   "t": "siquiera",
+   "inicio": 107.5
+  },
+  {
+   "t": "un",
+   "inicio": 107.94
+  },
+  {
+   "t": "programa",
+   "inicio": 108.06
+  },
+  {
+   "t": "de",
+   "inicio": 108.32
+  },
+  {
+   "t": "televisión",
+   "inicio": 108.52
+  },
+  {
+   "t": "propio",
+   "inicio": 109.0
+  },
+  {
+   "t": "que",
+   "inicio": 109.3
+  },
+  {
+   "t": "los",
+   "inicio": 109.5
+  },
+  {
+   "t": "impulsara.",
+   "inicio": 109.62
+  },
+  {
+   "t": "Lo",
+   "inicio": 110.6
+  },
+  {
+   "t": "que",
+   "inicio": 110.78
+  },
+  {
+   "t": "sí",
+   "inicio": 110.94
+  },
+  {
+   "t": "tenían",
+   "inicio": 111.14
+  },
+  {
+   "t": "era",
+   "inicio": 111.5
+  },
+  {
+   "t": "algo",
+   "inicio": 111.9
+  },
+  {
+   "t": "distinto:",
+   "inicio": 112.18
+  },
+  {
+   "t": "escribían",
+   "inicio": 113.2
+  },
+  {
+   "t": "y",
+   "inicio": 113.8
+  },
+  {
+   "t": "producían",
+   "inicio": 114.02
+  },
+  {
+   "t": "buena",
+   "inicio": 114.5
+  },
+  {
+   "t": "parte",
+   "inicio": 114.82
+  },
+  {
+   "t": "de",
+   "inicio": 115.22
+  },
+  {
+   "t": "su",
+   "inicio": 115.4
+  },
+  {
+   "t": "música,",
+   "inicio": 115.52
+  },
+  {
+   "t": "y",
+   "inicio": 116.18
+  },
+  {
+   "t": "hablaban",
+   "inicio": 116.34
+  },
+  {
+   "t": "directamente",
+   "inicio": 116.68
+  },
+  {
+   "t": "con",
+   "inicio": 117.14
+  },
+  {
+   "t": "sus",
+   "inicio": 117.6
+  },
+  {
+   "t": "fans",
+   "inicio": 117.76
+  },
+  {
+   "t": "por",
+   "inicio": 117.96
+  },
+  {
+   "t": "redes",
+   "inicio": 118.18
+  },
+  {
+   "t": "sociales.",
+   "inicio": 118.4
+  },
+  {
+   "t": "Sin",
+   "inicio": 119.36
+  },
+  {
+   "t": "saberlo,",
+   "inicio": 119.52
+  },
+  {
+   "t": "estaban",
+   "inicio": 120.26
+  },
+  {
+   "t": "construyendo",
+   "inicio": 120.58
+  },
+  {
+   "t": "la",
+   "inicio": 121.22
+  },
+  {
+   "t": "base",
+   "inicio": 121.36
+  },
+  {
+   "t": "de",
+   "inicio": 121.66
+  },
+  {
+   "t": "ARMY,",
+   "inicio": 121.82
+  },
+  {
+   "t": "el",
+   "inicio": 122.62
+  },
+  {
+   "t": "fandom",
+   "inicio": 122.78
+  },
+  {
+   "t": "que",
+   "inicio": 123.08
+  },
+  {
+   "t": "lo",
+   "inicio": 123.32
+  },
+  {
+   "t": "cambiaría",
+   "inicio": 123.46
+  },
+  {
+   "t": "todo.",
+   "inicio": 124.0
+  }
+ ],
+ "04-hyyh": [
+  {
+   "t": "El",
+   "inicio": 124.72
+  },
+  {
+   "t": "punto",
+   "inicio": 124.88
+  },
+  {
+   "t": "de",
+   "inicio": 125.1
+  },
+  {
+   "t": "inflexión",
+   "inicio": 125.26
+  },
+  {
+   "t": "llegó",
+   "inicio": 125.72
+  },
+  {
+   "t": "en",
+   "inicio": 125.98
+  },
+  {
+   "t": "2015",
+   "inicio": 126.12
+  },
+  {
+   "t": "con",
+   "inicio": 127.1
+  },
+  {
+   "t": "la",
+   "inicio": 127.2
+  },
+  {
+   "t": "serie",
+   "inicio": 127.34
+  },
+  {
+   "t": "The",
+   "inicio": 127.56
+  },
+  {
+   "t": "Most",
+   "inicio": 127.92
+  },
+  {
+   "t": "Beautiful",
+   "inicio": 128.2
+  },
+  {
+   "t": "Moment",
+   "inicio": 128.54
+  },
+  {
+   "t": "in",
+   "inicio": 129.0
+  },
+  {
+   "t": "Life,",
+   "inicio": 129.24
+  },
+  {
+   "t": "conocida",
+   "inicio": 129.84
+  },
+  {
+   "t": "como",
+   "inicio": 130.28
+  },
+  {
+   "t": "HYYH.",
+   "inicio": 130.56
+  },
+  {
+   "t": "Su",
+   "inicio": 132.14
+  },
+  {
+   "t": "canción",
+   "inicio": 132.46
+  },
+  {
+   "t": "I",
+   "inicio": 132.84
+  },
+  {
+   "t": "Need",
+   "inicio": 133.26
+  },
+  {
+   "t": "U",
+   "inicio": 133.46
+  },
+  {
+   "t": "les",
+   "inicio": 133.68
+  },
+  {
+   "t": "dio,",
+   "inicio": 134.12
+  },
+  {
+   "t": "el",
+   "inicio": 134.36
+  },
+  {
+   "t": "5",
+   "inicio": 134.64
+  },
+  {
+   "t": "de",
+   "inicio": 134.96
+  },
+  {
+   "t": "mayo",
+   "inicio": 135.16
+  },
+  {
+   "t": "de",
+   "inicio": 135.36
+  },
+  {
+   "t": "2015,",
+   "inicio": 135.52
+  },
+  {
+   "t": "su",
+   "inicio": 136.1
+  },
+  {
+   "t": "primera",
+   "inicio": 136.64
+  },
+  {
+   "t": "victoria",
+   "inicio": 137.04
+  },
+  {
+   "t": "en",
+   "inicio": 137.52
+  },
+  {
+   "t": "un",
+   "inicio": 137.64
+  },
+  {
+   "t": "programa",
+   "inicio": 137.74
+  },
+  {
+   "t": "musical",
+   "inicio": 138.0
+  },
+  {
+   "t": "coreano:",
+   "inicio": 138.46
+  },
+  {
+   "t": "el",
+   "inicio": 139.34
+  },
+  {
+   "t": "primer",
+   "inicio": 139.56
+  },
+  {
+   "t": "trofeo",
+   "inicio": 139.94
+  },
+  {
+   "t": "de",
+   "inicio": 140.52
+  },
+  {
+   "t": "su",
+   "inicio": 140.62
+  },
+  {
+   "t": "carrera,",
+   "inicio": 140.74
+  },
+  {
+   "t": "casi",
+   "inicio": 141.4
+  },
+  {
+   "t": "dos",
+   "inicio": 141.68
+  },
+  {
+   "t": "años",
+   "inicio": 142.02
+  },
+  {
+   "t": "después",
+   "inicio": 142.32
+  },
+  {
+   "t": "del",
+   "inicio": 142.68
+  },
+  {
+   "t": "debut.",
+   "inicio": 142.94
+  },
+  {
+   "t": "Meses",
+   "inicio": 143.82
+  },
+  {
+   "t": "después,",
+   "inicio": 144.14
+  },
+  {
+   "t": "Run",
+   "inicio": 144.96
+  },
+  {
+   "t": "confirmó",
+   "inicio": 145.08
+  },
+  {
+   "t": "que",
+   "inicio": 145.6
+  },
+  {
+   "t": "no",
+   "inicio": 145.74
+  },
+  {
+   "t": "había",
+   "inicio": 145.96
+  },
+  {
+   "t": "sido",
+   "inicio": 146.16
+  },
+  {
+   "t": "casualidad.",
+   "inicio": 146.48
+  },
+  {
+   "t": "La",
+   "inicio": 147.46
+  },
+  {
+   "t": "trilogía",
+   "inicio": 147.64
+  },
+  {
+   "t": "HYYH",
+   "inicio": 148.12
+  },
+  {
+   "t": "contaba",
+   "inicio": 149.24
+  },
+  {
+   "t": "la",
+   "inicio": 149.96
+  },
+  {
+   "t": "juventud",
+   "inicio": 150.1
+  },
+  {
+   "t": "con",
+   "inicio": 150.56
+  },
+  {
+   "t": "una",
+   "inicio": 150.74
+  },
+  {
+   "t": "honestidad",
+   "inicio": 150.92
+  },
+  {
+   "t": "nueva",
+   "inicio": 151.4
+  },
+  {
+   "t": "en",
+   "inicio": 151.76
+  },
+  {
+   "t": "el",
+   "inicio": 151.98
+  },
+  {
+   "t": "K-pop:",
+   "inicio": 152.08
+  },
+  {
+   "t": "amistad,",
+   "inicio": 152.88
+  },
+  {
+   "t": "pérdida,",
+   "inicio": 153.84
+  },
+  {
+   "t": "ansiedad",
+   "inicio": 154.56
+  },
+  {
+   "t": "y",
+   "inicio": 155.06
+  },
+  {
+   "t": "ganas",
+   "inicio": 155.48
+  },
+  {
+   "t": "de",
+   "inicio": 155.92
+  },
+  {
+   "t": "vivir.",
+   "inicio": 156.02
+  },
+  {
+   "t": "Los",
+   "inicio": 156.8
+  },
+  {
+   "t": "vídeos",
+   "inicio": 157.0
+  },
+  {
+   "t": "conectaban",
+   "inicio": 157.26
+  },
+  {
+   "t": "entre",
+   "inicio": 157.84
+  },
+  {
+   "t": "sí",
+   "inicio": 158.08
+  },
+  {
+   "t": "como",
+   "inicio": 158.3
+  },
+  {
+   "t": "una",
+   "inicio": 158.52
+  },
+  {
+   "t": "película,",
+   "inicio": 158.74
+  },
+  {
+   "t": "y",
+   "inicio": 159.48
+  },
+  {
+   "t": "los",
+   "inicio": 159.72
+  },
+  {
+   "t": "fans",
+   "inicio": 159.86
+  },
+  {
+   "t": "empezaron",
+   "inicio": 160.08
+  },
+  {
+   "t": "a",
+   "inicio": 160.7
+  },
+  {
+   "t": "teorizar",
+   "inicio": 160.82
+  },
+  {
+   "t": "sobre",
+   "inicio": 161.24
+  },
+  {
+   "t": "la",
+   "inicio": 161.48
+  },
+  {
+   "t": "historia.",
+   "inicio": 161.64
+  },
+  {
+   "t": "BTS",
+   "inicio": 162.48
+  },
+  {
+   "t": "ya",
+   "inicio": 162.94
+  },
+  {
+   "t": "no",
+   "inicio": 163.38
+  },
+  {
+   "t": "era",
+   "inicio": 163.52
+  },
+  {
+   "t": "un",
+   "inicio": 163.68
+  },
+  {
+   "t": "grupo",
+   "inicio": 163.82
+  },
+  {
+   "t": "más:",
+   "inicio": 164.02
+  },
+  {
+   "t": "era",
+   "inicio": 164.72
+  },
+  {
+   "t": "un",
+   "inicio": 164.92
+  },
+  {
+   "t": "universo",
+   "inicio": 165.08
+  },
+  {
+   "t": "que",
+   "inicio": 165.56
+  },
+  {
+   "t": "la",
+   "inicio": 165.78
+  },
+  {
+   "t": "gente",
+   "inicio": 165.88
+  },
+  {
+   "t": "quería",
+   "inicio": 166.12
+  },
+  {
+   "t": "descifrar.",
+   "inicio": 166.58
+  }
+ ],
+ "05-wings": [
+  {
+   "t": "En",
+   "inicio": 167.32
+  },
+  {
+   "t": "2016",
+   "inicio": 167.46
+  },
+  {
+   "t": "llegó",
+   "inicio": 168.04
+  },
+  {
+   "t": "la",
+   "inicio": 168.78
+  },
+  {
+   "t": "explosión.",
+   "inicio": 169.06
+  },
+  {
+   "t": "Su",
+   "inicio": 170.12
+  },
+  {
+   "t": "álbum",
+   "inicio": 170.26
+  },
+  {
+   "t": "Wings,",
+   "inicio": 170.52
+  },
+  {
+   "t": "con",
+   "inicio": 171.24
+  },
+  {
+   "t": "Blood",
+   "inicio": 171.38
+  },
+  {
+   "t": "Sweat",
+   "inicio": 171.66
+  },
+  {
+   "t": "&",
+   "inicio": 171.8
+  },
+  {
+   "t": "Tears,",
+   "inicio": 171.94
+  },
+  {
+   "t": "fue",
+   "inicio": 172.62
+  },
+  {
+   "t": "el",
+   "inicio": 172.78
+  },
+  {
+   "t": "primero",
+   "inicio": 172.9
+  },
+  {
+   "t": "en",
+   "inicio": 173.26
+  },
+  {
+   "t": "vender",
+   "inicio": 173.42
+  },
+  {
+   "t": "un",
+   "inicio": 173.68
+  },
+  {
+   "t": "millón",
+   "inicio": 174.0
+  },
+  {
+   "t": "de",
+   "inicio": 174.32
+  },
+  {
+   "t": "copias",
+   "inicio": 174.46
+  },
+  {
+   "t": "en",
+   "inicio": 174.82
+  },
+  {
+   "t": "Corea",
+   "inicio": 175.02
+  },
+  {
+   "t": "del",
+   "inicio": 175.38
+  },
+  {
+   "t": "Sur.",
+   "inicio": 175.52
+  },
+  {
+   "t": "Y",
+   "inicio": 176.12
+  },
+  {
+   "t": "en",
+   "inicio": 176.3
+  },
+  {
+   "t": "noviembre",
+   "inicio": 176.42
+  },
+  {
+   "t": "de",
+   "inicio": 176.8
+  },
+  {
+   "t": "ese",
+   "inicio": 176.94
+  },
+  {
+   "t": "año",
+   "inicio": 177.14
+  },
+  {
+   "t": "ganaron",
+   "inicio": 177.44
+  },
+  {
+   "t": "su",
+   "inicio": 177.9
+  },
+  {
+   "t": "primer",
+   "inicio": 178.08
+  },
+  {
+   "t": "Daesang,",
+   "inicio": 178.4
+  },
+  {
+   "t": "el",
+   "inicio": 179.34
+  },
+  {
+   "t": "premio",
+   "inicio": 179.48
+  },
+  {
+   "t": "mayor",
+   "inicio": 179.8
+  },
+  {
+   "t": "de",
+   "inicio": 180.18
+  },
+  {
+   "t": "la",
+   "inicio": 180.32
+  },
+  {
+   "t": "música",
+   "inicio": 180.42
+  },
+  {
+   "t": "coreana:",
+   "inicio": 180.72
+  },
+  {
+   "t": "Álbum",
+   "inicio": 181.52
+  },
+  {
+   "t": "del",
+   "inicio": 181.84
+  },
+  {
+   "t": "Año",
+   "inicio": 182.04
+  },
+  {
+   "t": "en",
+   "inicio": 182.3
+  },
+  {
+   "t": "los",
+   "inicio": 182.56
+  },
+  {
+   "t": "Melon",
+   "inicio": 182.68
+  },
+  {
+   "t": "Music",
+   "inicio": 183.08
+  },
+  {
+   "t": "Awards.",
+   "inicio": 183.36
+  },
+  {
+   "t": "Dos",
+   "inicio": 184.36
+  },
+  {
+   "t": "semanas",
+   "inicio": 184.54
+  },
+  {
+   "t": "después",
+   "inicio": 184.8
+  },
+  {
+   "t": "sumaron",
+   "inicio": 185.26
+  },
+  {
+   "t": "otro:",
+   "inicio": 185.8
+  },
+  {
+   "t": "Artista",
+   "inicio": 186.48
+  },
+  {
+   "t": "del",
+   "inicio": 186.98
+  },
+  {
+   "t": "Año",
+   "inicio": 187.14
+  },
+  {
+   "t": "en",
+   "inicio": 187.4
+  },
+  {
+   "t": "los",
+   "inicio": 187.68
+  },
+  {
+   "t": "MAMA.",
+   "inicio": 187.84
+  },
+  {
+   "t": "Para",
+   "inicio": 188.47
+  },
+  {
+   "t": "un",
+   "inicio": 188.82
+  },
+  {
+   "t": "grupo",
+   "inicio": 188.98
+  },
+  {
+   "t": "de",
+   "inicio": 189.14
+  },
+  {
+   "t": "una",
+   "inicio": 189.36
+  },
+  {
+   "t": "agencia",
+   "inicio": 189.54
+  },
+  {
+   "t": "pequeña,",
+   "inicio": 189.9
+  },
+  {
+   "t": "aquello",
+   "inicio": 190.88
+  },
+  {
+   "t": "era",
+   "inicio": 191.08
+  },
+  {
+   "t": "histórico.",
+   "inicio": 191.3
+  },
+  {
+   "t": "Wings",
+   "inicio": 192.42
+  },
+  {
+   "t": "mezclaba",
+   "inicio": 192.68
+  },
+  {
+   "t": "literatura,",
+   "inicio": 193.24
+  },
+  {
+   "t": "arte",
+   "inicio": 194.24
+  },
+  {
+   "t": "y",
+   "inicio": 194.5
+  },
+  {
+   "t": "una",
+   "inicio": 194.78
+  },
+  {
+   "t": "producción",
+   "inicio": 194.9
+  },
+  {
+   "t": "oscura",
+   "inicio": 195.22
+  },
+  {
+   "t": "y",
+   "inicio": 195.82
+  },
+  {
+   "t": "ambiciosa",
+   "inicio": 195.94
+  },
+  {
+   "t": "que",
+   "inicio": 196.58
+  },
+  {
+   "t": "nadie",
+   "inicio": 196.74
+  },
+  {
+   "t": "esperaba",
+   "inicio": 197.08
+  },
+  {
+   "t": "de",
+   "inicio": 197.64
+  },
+  {
+   "t": "un",
+   "inicio": 197.78
+  },
+  {
+   "t": "grupo",
+   "inicio": 197.88
+  },
+  {
+   "t": "de",
+   "inicio": 198.1
+  },
+  {
+   "t": "K-pop.",
+   "inicio": 198.28
+  },
+  {
+   "t": "BTS",
+   "inicio": 199.04
+  },
+  {
+   "t": "había",
+   "inicio": 199.54
+  },
+  {
+   "t": "pasado",
+   "inicio": 200.0
+  },
+  {
+   "t": "de",
+   "inicio": 200.34
+  },
+  {
+   "t": "promesa",
+   "inicio": 200.56
+  },
+  {
+   "t": "a",
+   "inicio": 201.04
+  },
+  {
+   "t": "fenómeno",
+   "inicio": 201.32
+  },
+  {
+   "t": "nacional.",
+   "inicio": 201.88
+  },
+  {
+   "t": "Y",
+   "inicio": 202.76
+  },
+  {
+   "t": "el",
+   "inicio": 202.9
+  },
+  {
+   "t": "siguiente",
+   "inicio": 203.02
+  },
+  {
+   "t": "paso",
+   "inicio": 203.26
+  },
+  {
+   "t": "era",
+   "inicio": 203.72
+  },
+  {
+   "t": "mucho",
+   "inicio": 204.06
+  },
+  {
+   "t": "más",
+   "inicio": 204.5
+  },
+  {
+   "t": "grande:",
+   "inicio": 204.8
+  },
+  {
+   "t": "conquistar",
+   "inicio": 205.62
+  },
+  {
+   "t": "el",
+   "inicio": 206.08
+  },
+  {
+   "t": "mercado",
+   "inicio": 206.18
+  },
+  {
+   "t": "que",
+   "inicio": 206.5
+  },
+  {
+   "t": "nadie",
+   "inicio": 206.76
+  },
+  {
+   "t": "había",
+   "inicio": 207.12
+  },
+  {
+   "t": "conquistado,",
+   "inicio": 207.5
+  },
+  {
+   "t": "Estados",
+   "inicio": 208.66
+  },
+  {
+   "t": "Unidos.",
+   "inicio": 209.04
+  }
+ ],
+ "06-love-yourself-1": [
+  {
+   "t": "En",
+   "inicio": 209.54
+  },
+  {
+   "t": "2017,",
+   "inicio": 210.14
+  },
+  {
+   "t": "su",
+   "inicio": 211.34
+  },
+  {
+   "t": "canción",
+   "inicio": 211.44
+  },
+  {
+   "t": "DNA",
+   "inicio": 211.84
+  },
+  {
+   "t": "entró",
+   "inicio": 212.82
+  },
+  {
+   "t": "en",
+   "inicio": 213.2
+  },
+  {
+   "t": "el",
+   "inicio": 213.32
+  },
+  {
+   "t": "Billboard",
+   "inicio": 213.44
+  },
+  {
+   "t": "Hot",
+   "inicio": 213.76
+  },
+  {
+   "t": "100,",
+   "inicio": 214.2
+  },
+  {
+   "t": "la",
+   "inicio": 214.94
+  },
+  {
+   "t": "lista",
+   "inicio": 215.08
+  },
+  {
+   "t": "de",
+   "inicio": 215.28
+  },
+  {
+   "t": "canciones",
+   "inicio": 215.46
+  },
+  {
+   "t": "más",
+   "inicio": 215.82
+  },
+  {
+   "t": "importante",
+   "inicio": 216.16
+  },
+  {
+   "t": "de",
+   "inicio": 216.84
+  },
+  {
+   "t": "Estados",
+   "inicio": 217.04
+  },
+  {
+   "t": "Unidos,",
+   "inicio": 217.28
+  },
+  {
+   "t": "algo",
+   "inicio": 218.12
+  },
+  {
+   "t": "inédito",
+   "inicio": 218.32
+  },
+  {
+   "t": "para",
+   "inicio": 218.9
+  },
+  {
+   "t": "un",
+   "inicio": 219.12
+  },
+  {
+   "t": "grupo",
+   "inicio": 219.24
+  },
+  {
+   "t": "coreano",
+   "inicio": 219.44
+  },
+  {
+   "t": "en",
+   "inicio": 219.9
+  },
+  {
+   "t": "ese",
+   "inicio": 220.08
+  },
+  {
+   "t": "momento.",
+   "inicio": 220.24
+  },
+  {
+   "t": "Poco",
+   "inicio": 221.12
+  },
+  {
+   "t": "después,",
+   "inicio": 221.38
+  },
+  {
+   "t": "el",
+   "inicio": 222.16
+  },
+  {
+   "t": "remix",
+   "inicio": 222.26
+  },
+  {
+   "t": "de",
+   "inicio": 222.52
+  },
+  {
+   "t": "MIC",
+   "inicio": 222.76
+  },
+  {
+   "t": "Drop",
+   "inicio": 222.98
+  },
+  {
+   "t": "llegó",
+   "inicio": 223.24
+  },
+  {
+   "t": "al",
+   "inicio": 223.62
+  },
+  {
+   "t": "número",
+   "inicio": 223.82
+  },
+  {
+   "t": "veintiocho.",
+   "inicio": 224.08
+  },
+  {
+   "t": "Pero",
+   "inicio": 225.14
+  },
+  {
+   "t": "el",
+   "inicio": 225.34
+  },
+  {
+   "t": "golpe",
+   "inicio": 225.48
+  },
+  {
+   "t": "definitivo",
+   "inicio": 225.72
+  },
+  {
+   "t": "llegó",
+   "inicio": 226.36
+  },
+  {
+   "t": "en",
+   "inicio": 226.62
+  },
+  {
+   "t": "mayo",
+   "inicio": 226.8
+  },
+  {
+   "t": "de",
+   "inicio": 227.04
+  },
+  {
+   "t": "2018:",
+   "inicio": 227.26
+  },
+  {
+   "t": "Love",
+   "inicio": 228.6
+  },
+  {
+   "t": "Yourself:",
+   "inicio": 228.88
+  },
+  {
+   "t": "Tear",
+   "inicio": 229.7
+  },
+  {
+   "t": "debutó",
+   "inicio": 230.26
+  },
+  {
+   "t": "directamente",
+   "inicio": 231.12
+  },
+  {
+   "t": "en",
+   "inicio": 231.12
+  },
+  {
+   "t": "el",
+   "inicio": 231.46
+  },
+  {
+   "t": "número",
+   "inicio": 231.56
+  },
+  {
+   "t": "uno",
+   "inicio": 231.8
+  },
+  {
+   "t": "del",
+   "inicio": 232.1
+  },
+  {
+   "t": "Billboard",
+   "inicio": 232.3
+  },
+  {
+   "t": "200,",
+   "inicio": 232.66
+  },
+  {
+   "t": "convirtiéndose",
+   "inicio": 233.6
+  },
+  {
+   "t": "en",
+   "inicio": 234.34
+  },
+  {
+   "t": "el",
+   "inicio": 234.48
+  },
+  {
+   "t": "primer",
+   "inicio": 234.6
+  },
+  {
+   "t": "álbum",
+   "inicio": 234.88
+  },
+  {
+   "t": "coreano",
+   "inicio": 235.2
+  },
+  {
+   "t": "en",
+   "inicio": 235.68
+  },
+  {
+   "t": "liderar",
+   "inicio": 235.84
+  },
+  {
+   "t": "la",
+   "inicio": 236.2
+  },
+  {
+   "t": "lista",
+   "inicio": 236.32
+  },
+  {
+   "t": "de",
+   "inicio": 236.56
+  },
+  {
+   "t": "álbumes",
+   "inicio": 236.76
+  },
+  {
+   "t": "de",
+   "inicio": 237.18
+  },
+  {
+   "t": "Estados",
+   "inicio": 237.28
+  },
+  {
+   "t": "Unidos.",
+   "inicio": 237.56
+  },
+  {
+   "t": "Su",
+   "inicio": 238.48
+  },
+  {
+   "t": "sencillo",
+   "inicio": 238.66
+  },
+  {
+   "t": "Fake",
+   "inicio": 239.36
+  },
+  {
+   "t": "Love",
+   "inicio": 239.52
+  },
+  {
+   "t": "entró",
+   "inicio": 240.08
+  },
+  {
+   "t": "en",
+   "inicio": 240.38
+  },
+  {
+   "t": "el",
+   "inicio": 240.5
+  },
+  {
+   "t": "top",
+   "inicio": 240.64
+  },
+  {
+   "t": "diez",
+   "inicio": 240.82
+  },
+  {
+   "t": "del",
+   "inicio": 241.1
+  },
+  {
+   "t": "Hot",
+   "inicio": 241.34
+  },
+  {
+   "t": "100.",
+   "inicio": 241.6
+  },
+  {
+   "t": "La",
+   "inicio": 242.18
+  },
+  {
+   "t": "prensa",
+   "inicio": 242.52
+  },
+  {
+   "t": "estadounidense",
+   "inicio": 242.88
+  },
+  {
+   "t": "ya",
+   "inicio": 243.6
+  },
+  {
+   "t": "no",
+   "inicio": 243.84
+  },
+  {
+   "t": "preguntaba",
+   "inicio": 243.96
+  },
+  {
+   "t": "quiénes",
+   "inicio": 244.48
+  },
+  {
+   "t": "eran:",
+   "inicio": 245.02
+  },
+  {
+   "t": "preguntaba",
+   "inicio": 245.5
+  },
+  {
+   "t": "cómo",
+   "inicio": 246.04
+  },
+  {
+   "t": "lo",
+   "inicio": 246.46
+  },
+  {
+   "t": "habían",
+   "inicio": 246.64
+  },
+  {
+   "t": "hecho.",
+   "inicio": 246.92
+  },
+  {
+   "t": "La",
+   "inicio": 247.64
+  },
+  {
+   "t": "respuesta",
+   "inicio": 247.78
+  },
+  {
+   "t": "tenía",
+   "inicio": 248.14
+  },
+  {
+   "t": "nombre",
+   "inicio": 248.68
+  },
+  {
+   "t": "propio:",
+   "inicio": 249.06
+  },
+  {
+   "t": "ARMY,",
+   "inicio": 249.88
+  },
+  {
+   "t": "una",
+   "inicio": 250.62
+  },
+  {
+   "t": "comunidad",
+   "inicio": 250.78
+  },
+  {
+   "t": "global",
+   "inicio": 251.22
+  },
+  {
+   "t": "organizada",
+   "inicio": 251.54
+  },
+  {
+   "t": "como",
+   "inicio": 252.24
+  },
+  {
+   "t": "ninguna",
+   "inicio": 252.52
+  },
+  {
+   "t": "otra.",
+   "inicio": 253.02
+  }
+ ],
+ "07-love-yourself-2": [
+  {
+   "t": "El",
+   "inicio": 253.74
+  },
+  {
+   "t": "24",
+   "inicio": 253.88
+  },
+  {
+   "t": "de",
+   "inicio": 254.3
+  },
+  {
+   "t": "septiembre",
+   "inicio": 254.56
+  },
+  {
+   "t": "de",
+   "inicio": 255.02
+  },
+  {
+   "t": "2018,",
+   "inicio": 255.18
+  },
+  {
+   "t": "RM",
+   "inicio": 256.34
+  },
+  {
+   "t": "se",
+   "inicio": 256.78
+  },
+  {
+   "t": "subió",
+   "inicio": 257.14
+  },
+  {
+   "t": "al",
+   "inicio": 257.44
+  },
+  {
+   "t": "estrado",
+   "inicio": 257.56
+  },
+  {
+   "t": "de",
+   "inicio": 257.92
+  },
+  {
+   "t": "la",
+   "inicio": 258.1
+  },
+  {
+   "t": "Asamblea",
+   "inicio": 258.2
+  },
+  {
+   "t": "General",
+   "inicio": 258.64
+  },
+  {
+   "t": "de",
+   "inicio": 258.94
+  },
+  {
+   "t": "la",
+   "inicio": 259.14
+  },
+  {
+   "t": "ONU",
+   "inicio": 259.24
+  },
+  {
+   "t": "en",
+   "inicio": 259.56
+  },
+  {
+   "t": "Nueva",
+   "inicio": 259.68
+  },
+  {
+   "t": "York",
+   "inicio": 259.9
+  },
+  {
+   "t": "y",
+   "inicio": 260.2
+  },
+  {
+   "t": "pronunció",
+   "inicio": 260.54
+  },
+  {
+   "t": "el",
+   "inicio": 261.04
+  },
+  {
+   "t": "discurso",
+   "inicio": 261.12
+  },
+  {
+   "t": "Speak",
+   "inicio": 261.62
+  },
+  {
+   "t": "Yourself,",
+   "inicio": 262.06
+  },
+  {
+   "t": "ante",
+   "inicio": 262.98
+  },
+  {
+   "t": "líderes",
+   "inicio": 263.26
+  },
+  {
+   "t": "de",
+   "inicio": 263.78
+  },
+  {
+   "t": "todo",
+   "inicio": 263.9
+  },
+  {
+   "t": "el",
+   "inicio": 264.22
+  },
+  {
+   "t": "mundo:",
+   "inicio": 264.42
+  },
+  {
+   "t": "«Habla",
+   "inicio": 265.18
+  },
+  {
+   "t": "por",
+   "inicio": 265.52
+  },
+  {
+   "t": "ti",
+   "inicio": 265.76
+  },
+  {
+   "t": "mismo».",
+   "inicio": 265.92
+  },
+  {
+   "t": "Un",
+   "inicio": 266.9
+  },
+  {
+   "t": "grupo",
+   "inicio": 267.06
+  },
+  {
+   "t": "de",
+   "inicio": 267.24
+  },
+  {
+   "t": "K-pop",
+   "inicio": 267.44
+  },
+  {
+   "t": "hablando",
+   "inicio": 267.88
+  },
+  {
+   "t": "en",
+   "inicio": 268.22
+  },
+  {
+   "t": "la",
+   "inicio": 268.46
+  },
+  {
+   "t": "ONU",
+   "inicio": 268.58
+  },
+  {
+   "t": "era",
+   "inicio": 268.92
+  },
+  {
+   "t": "algo",
+   "inicio": 269.14
+  },
+  {
+   "t": "nunca",
+   "inicio": 269.44
+  },
+  {
+   "t": "visto.",
+   "inicio": 269.78
+  },
+  {
+   "t": "Doce",
+   "inicio": 270.9
+  },
+  {
+   "t": "días",
+   "inicio": 271.3
+  },
+  {
+   "t": "después,",
+   "inicio": 271.52
+  },
+  {
+   "t": "BTS",
+   "inicio": 272.24
+  },
+  {
+   "t": "llenó",
+   "inicio": 272.72
+  },
+  {
+   "t": "el",
+   "inicio": 273.22
+  },
+  {
+   "t": "Citi",
+   "inicio": 273.36
+  },
+  {
+   "t": "Field",
+   "inicio": 273.56
+  },
+  {
+   "t": "de",
+   "inicio": 273.9
+  },
+  {
+   "t": "Nueva",
+   "inicio": 274.06
+  },
+  {
+   "t": "York,",
+   "inicio": 274.28
+  },
+  {
+   "t": "el",
+   "inicio": 274.88
+  },
+  {
+   "t": "primer",
+   "inicio": 274.98
+  },
+  {
+   "t": "estadio",
+   "inicio": 275.28
+  },
+  {
+   "t": "de",
+   "inicio": 275.74
+  },
+  {
+   "t": "Estados",
+   "inicio": 275.84
+  },
+  {
+   "t": "Unidos",
+   "inicio": 276.1
+  },
+  {
+   "t": "encabezado",
+   "inicio": 276.52
+  },
+  {
+   "t": "por",
+   "inicio": 277.28
+  },
+  {
+   "t": "un",
+   "inicio": 277.5
+  },
+  {
+   "t": "artista",
+   "inicio": 277.62
+  },
+  {
+   "t": "coreano,",
+   "inicio": 278.04
+  },
+  {
+   "t": "con",
+   "inicio": 278.76
+  },
+  {
+   "t": "entradas",
+   "inicio": 278.9
+  },
+  {
+   "t": "agotadas",
+   "inicio": 279.26
+  },
+  {
+   "t": "en",
+   "inicio": 279.92
+  },
+  {
+   "t": "menos",
+   "inicio": 280.22
+  },
+  {
+   "t": "de",
+   "inicio": 280.48
+  },
+  {
+   "t": "diez",
+   "inicio": 280.7
+  },
+  {
+   "t": "minutos.",
+   "inicio": 281.02
+  },
+  {
+   "t": "Su",
+   "inicio": 282.06
+  },
+  {
+   "t": "gira",
+   "inicio": 282.24
+  },
+  {
+   "t": "mundial",
+   "inicio": 282.46
+  },
+  {
+   "t": "Love",
+   "inicio": 282.84
+  },
+  {
+   "t": "Yourself",
+   "inicio": 283.26
+  },
+  {
+   "t": "ya",
+   "inicio": 283.76
+  },
+  {
+   "t": "era",
+   "inicio": 284.06
+  },
+  {
+   "t": "un",
+   "inicio": 284.2
+  },
+  {
+   "t": "fenómeno",
+   "inicio": 284.36
+  },
+  {
+   "t": "global.",
+   "inicio": 284.94
+  },
+  {
+   "t": "Y",
+   "inicio": 285.8
+  },
+  {
+   "t": "en",
+   "inicio": 285.98
+  },
+  {
+   "t": "2019,",
+   "inicio": 286.1
+  },
+  {
+   "t": "con",
+   "inicio": 287.14
+  },
+  {
+   "t": "Map",
+   "inicio": 287.28
+  },
+  {
+   "t": "of",
+   "inicio": 287.56
+  },
+  {
+   "t": "the",
+   "inicio": 287.7
+  },
+  {
+   "t": "Soul:",
+   "inicio": 287.84
+  },
+  {
+   "t": "Persona,",
+   "inicio": 288.06
+  },
+  {
+   "t": "lograron",
+   "inicio": 289.0
+  },
+  {
+   "t": "tres",
+   "inicio": 289.34
+  },
+  {
+   "t": "álbumes",
+   "inicio": 289.58
+  },
+  {
+   "t": "número",
+   "inicio": 290.16
+  },
+  {
+   "t": "uno",
+   "inicio": 290.36
+  },
+  {
+   "t": "en",
+   "inicio": 290.7
+  },
+  {
+   "t": "Estados",
+   "inicio": 290.84
+  },
+  {
+   "t": "Unidos",
+   "inicio": 291.08
+  },
+  {
+   "t": "en",
+   "inicio": 291.54
+  },
+  {
+   "t": "menos",
+   "inicio": 291.88
+  },
+  {
+   "t": "de",
+   "inicio": 292.16
+  },
+  {
+   "t": "un",
+   "inicio": 292.4
+  },
+  {
+   "t": "año,",
+   "inicio": 292.58
+  },
+  {
+   "t": "algo",
+   "inicio": 293.2
+  },
+  {
+   "t": "que",
+   "inicio": 293.44
+  },
+  {
+   "t": "solo",
+   "inicio": 293.62
+  },
+  {
+   "t": "The",
+   "inicio": 293.86
+  },
+  {
+   "t": "Beatles",
+   "inicio": 294.12
+  },
+  {
+   "t": "había",
+   "inicio": 294.36
+  },
+  {
+   "t": "conseguido.",
+   "inicio": 294.82
+  }
+ ],
+ "08-map-of-the-soul": [
+  {
+   "t": "La",
+   "inicio": 295.76
+  },
+  {
+   "t": "gira",
+   "inicio": 295.92
+  },
+  {
+   "t": "de",
+   "inicio": 296.14
+  },
+  {
+   "t": "estadios",
+   "inicio": 296.28
+  },
+  {
+   "t": "de",
+   "inicio": 296.72
+  },
+  {
+   "t": "2019",
+   "inicio": 296.86
+  },
+  {
+   "t": "dejó",
+   "inicio": 297.62
+  },
+  {
+   "t": "cifras",
+   "inicio": 298.12
+  },
+  {
+   "t": "de",
+   "inicio": 298.48
+  },
+  {
+   "t": "otro",
+   "inicio": 298.74
+  },
+  {
+   "t": "planeta:",
+   "inicio": 299.0
+  },
+  {
+   "t": "ciento",
+   "inicio": 299.52
+  },
+  {
+   "t": "trece",
+   "inicio": 300.58
+  },
+  {
+   "t": "mil",
+   "inicio": 300.77
+  },
+  {
+   "t": "personas",
+   "inicio": 300.96
+  },
+  {
+   "t": "en",
+   "inicio": 301.32
+  },
+  {
+   "t": "el",
+   "inicio": 301.6
+  },
+  {
+   "t": "Rose",
+   "inicio": 301.74
+  },
+  {
+   "t": "Bowl",
+   "inicio": 301.92
+  },
+  {
+   "t": "de",
+   "inicio": 302.18
+  },
+  {
+   "t": "Los",
+   "inicio": 302.32
+  },
+  {
+   "t": "Ángeles",
+   "inicio": 302.42
+  },
+  {
+   "t": "y",
+   "inicio": 302.88
+  },
+  {
+   "t": "más",
+   "inicio": 303.22
+  },
+  {
+   "t": "de",
+   "inicio": 303.38
+  },
+  {
+   "t": "ciento",
+   "inicio": 303.54
+  },
+  {
+   "t": "catorce",
+   "inicio": 304.14
+  },
+  {
+   "t": "mil",
+   "inicio": 304.39
+  },
+  {
+   "t": "en",
+   "inicio": 304.64
+  },
+  {
+   "t": "Wembley,",
+   "inicio": 304.84
+  },
+  {
+   "t": "Londres,",
+   "inicio": 305.46
+  },
+  {
+   "t": "agotado",
+   "inicio": 306.12
+  },
+  {
+   "t": "en",
+   "inicio": 306.58
+  },
+  {
+   "t": "noventa",
+   "inicio": 306.74
+  },
+  {
+   "t": "minutos.",
+   "inicio": 307.28
+  },
+  {
+   "t": "Fueron",
+   "inicio": 308.2
+  },
+  {
+   "t": "el",
+   "inicio": 308.5
+  },
+  {
+   "t": "primer",
+   "inicio": 308.62
+  },
+  {
+   "t": "acto",
+   "inicio": 308.92
+  },
+  {
+   "t": "asiático",
+   "inicio": 309.28
+  },
+  {
+   "t": "y",
+   "inicio": 309.8
+  },
+  {
+   "t": "no",
+   "inicio": 310.08
+  },
+  {
+   "t": "angloparlante",
+   "inicio": 310.28
+  },
+  {
+   "t": "en",
+   "inicio": 311.04
+  },
+  {
+   "t": "encabezar",
+   "inicio": 311.26
+  },
+  {
+   "t": "y",
+   "inicio": 311.86
+  },
+  {
+   "t": "agotar",
+   "inicio": 312.02
+  },
+  {
+   "t": "Wembley.",
+   "inicio": 312.5
+  },
+  {
+   "t": "En",
+   "inicio": 313.38
+  },
+  {
+   "t": "febrero",
+   "inicio": 313.58
+  },
+  {
+   "t": "de",
+   "inicio": 313.92
+  },
+  {
+   "t": "2020,",
+   "inicio": 314.04
+  },
+  {
+   "t": "su",
+   "inicio": 315.06
+  },
+  {
+   "t": "álbum",
+   "inicio": 315.2
+  },
+  {
+   "t": "Map",
+   "inicio": 315.48
+  },
+  {
+   "t": "of",
+   "inicio": 315.9
+  },
+  {
+   "t": "the",
+   "inicio": 316.1
+  },
+  {
+   "t": "Soul:",
+   "inicio": 316.22
+  },
+  {
+   "t": "7",
+   "inicio": 316.52
+  },
+  {
+   "t": "vendió",
+   "inicio": 316.92
+  },
+  {
+   "t": "tres",
+   "inicio": 317.66
+  },
+  {
+   "t": "millones",
+   "inicio": 317.96
+  },
+  {
+   "t": "trescientas",
+   "inicio": 319.7
+  },
+  {
+   "t": "setenta",
+   "inicio": 319.83
+  },
+  {
+   "t": "y",
+   "inicio": 319.895
+  },
+  {
+   "t": "ocho",
+   "inicio": 319.928
+  },
+  {
+   "t": "mil",
+   "inicio": 319.944
+  },
+  {
+   "t": "copias",
+   "inicio": 319.96
+  },
+  {
+   "t": "en",
+   "inicio": 320.34
+  },
+  {
+   "t": "su",
+   "inicio": 320.52
+  },
+  {
+   "t": "primera",
+   "inicio": 320.64
+  },
+  {
+   "t": "semana",
+   "inicio": 320.98
+  },
+  {
+   "t": "en",
+   "inicio": 321.4
+  },
+  {
+   "t": "Corea,",
+   "inicio": 321.62
+  },
+  {
+   "t": "un",
+   "inicio": 322.26
+  },
+  {
+   "t": "récord",
+   "inicio": 322.44
+  },
+  {
+   "t": "histórico,",
+   "inicio": 322.82
+  },
+  {
+   "t": "y",
+   "inicio": 323.84
+  },
+  {
+   "t": "superó",
+   "inicio": 323.92
+  },
+  {
+   "t": "los",
+   "inicio": 324.24
+  },
+  {
+   "t": "cuatro",
+   "inicio": 324.4
+  },
+  {
+   "t": "millones",
+   "inicio": 324.7
+  },
+  {
+   "t": "en",
+   "inicio": 325.14
+  },
+  {
+   "t": "solo",
+   "inicio": 325.5
+  },
+  {
+   "t": "nueve",
+   "inicio": 325.7
+  },
+  {
+   "t": "días.",
+   "inicio": 326.12
+  },
+  {
+   "t": "BTS",
+   "inicio": 326.48
+  },
+  {
+   "t": "ya",
+   "inicio": 327.4
+  },
+  {
+   "t": "no",
+   "inicio": 327.84
+  },
+  {
+   "t": "competía",
+   "inicio": 327.98
+  },
+  {
+   "t": "con",
+   "inicio": 328.48
+  },
+  {
+   "t": "otros",
+   "inicio": 328.66
+  },
+  {
+   "t": "grupos",
+   "inicio": 328.9
+  },
+  {
+   "t": "de",
+   "inicio": 329.22
+  },
+  {
+   "t": "K-pop:",
+   "inicio": 329.44
+  },
+  {
+   "t": "competía",
+   "inicio": 330.12
+  },
+  {
+   "t": "con",
+   "inicio": 330.72
+  },
+  {
+   "t": "las",
+   "inicio": 330.9
+  },
+  {
+   "t": "mayores",
+   "inicio": 331.06
+  },
+  {
+   "t": "estrellas",
+   "inicio": 331.54
+  },
+  {
+   "t": "del",
+   "inicio": 332.18
+  },
+  {
+   "t": "pop",
+   "inicio": 332.34
+  },
+  {
+   "t": "mundial.",
+   "inicio": 332.6
+  },
+  {
+   "t": "Y",
+   "inicio": 333.56
+  },
+  {
+   "t": "entonces,",
+   "inicio": 333.8
+  },
+  {
+   "t": "en",
+   "inicio": 334.6
+  },
+  {
+   "t": "plena",
+   "inicio": 334.78
+  },
+  {
+   "t": "pandemia,",
+   "inicio": 335.1
+  },
+  {
+   "t": "llegó",
+   "inicio": 335.9
+  },
+  {
+   "t": "la",
+   "inicio": 336.1
+  },
+  {
+   "t": "canción",
+   "inicio": 336.28
+  },
+  {
+   "t": "que",
+   "inicio": 336.66
+  },
+  {
+   "t": "lo",
+   "inicio": 336.88
+  },
+  {
+   "t": "cambió",
+   "inicio": 337.0
+  },
+  {
+   "t": "todo.",
+   "inicio": 337.48
+  }
+ ],
+ "09-dynamite": [
+  {
+   "t": "El",
+   "inicio": 338.22
+  },
+  {
+   "t": "21",
+   "inicio": 338.36
+  },
+  {
+   "t": "de",
+   "inicio": 338.7
+  },
+  {
+   "t": "agosto",
+   "inicio": 338.92
+  },
+  {
+   "t": "de",
+   "inicio": 339.24
+  },
+  {
+   "t": "2020",
+   "inicio": 339.4
+  },
+  {
+   "t": "publicaron",
+   "inicio": 340.0
+  },
+  {
+   "t": "Dynamite,",
+   "inicio": 340.74
+  },
+  {
+   "t": "su",
+   "inicio": 341.8
+  },
+  {
+   "t": "primera",
+   "inicio": 341.94
+  },
+  {
+   "t": "canción",
+   "inicio": 342.22
+  },
+  {
+   "t": "íntegramente",
+   "inicio": 342.66
+  },
+  {
+   "t": "en",
+   "inicio": 343.64
+  },
+  {
+   "t": "inglés.",
+   "inicio": 343.8
+  },
+  {
+   "t": "Debutó",
+   "inicio": 344.52
+  },
+  {
+   "t": "directamente",
+   "inicio": 345.0
+  },
+  {
+   "t": "en",
+   "inicio": 345.42
+  },
+  {
+   "t": "el",
+   "inicio": 345.82
+  },
+  {
+   "t": "número",
+   "inicio": 345.92
+  },
+  {
+   "t": "uno",
+   "inicio": 346.14
+  },
+  {
+   "t": "del",
+   "inicio": 346.44
+  },
+  {
+   "t": "Billboard",
+   "inicio": 346.66
+  },
+  {
+   "t": "Hot",
+   "inicio": 347.02
+  },
+  {
+   "t": "100:",
+   "inicio": 347.4
+  },
+  {
+   "t": "BTS",
+   "inicio": 348.12
+  },
+  {
+   "t": "se",
+   "inicio": 348.62
+  },
+  {
+   "t": "convirtió",
+   "inicio": 348.94
+  },
+  {
+   "t": "en",
+   "inicio": 349.4
+  },
+  {
+   "t": "el",
+   "inicio": 349.5
+  },
+  {
+   "t": "primer",
+   "inicio": 349.62
+  },
+  {
+   "t": "acto",
+   "inicio": 349.9
+  },
+  {
+   "t": "totalmente",
+   "inicio": 350.28
+  },
+  {
+   "t": "surcoreano",
+   "inicio": 350.82
+  },
+  {
+   "t": "en",
+   "inicio": 351.6
+  },
+  {
+   "t": "liderar",
+   "inicio": 351.76
+  },
+  {
+   "t": "esa",
+   "inicio": 352.08
+  },
+  {
+   "t": "lista,",
+   "inicio": 352.3
+  },
+  {
+   "t": "y",
+   "inicio": 352.98
+  },
+  {
+   "t": "se",
+   "inicio": 353.04
+  },
+  {
+   "t": "mantuvo",
+   "inicio": 353.16
+  },
+  {
+   "t": "tres",
+   "inicio": 353.52
+  },
+  {
+   "t": "semanas",
+   "inicio": 353.88
+  },
+  {
+   "t": "en",
+   "inicio": 354.32
+  },
+  {
+   "t": "la",
+   "inicio": 354.58
+  },
+  {
+   "t": "cima.",
+   "inicio": 354.7
+  },
+  {
+   "t": "En",
+   "inicio": 355.36
+  },
+  {
+   "t": "2021",
+   "inicio": 355.64
+  },
+  {
+   "t": "repitieron",
+   "inicio": 356.52
+  },
+  {
+   "t": "con",
+   "inicio": 357.0
+  },
+  {
+   "t": "Butter,",
+   "inicio": 357.22
+  },
+  {
+   "t": "diez",
+   "inicio": 357.9
+  },
+  {
+   "t": "semanas",
+   "inicio": 358.14
+  },
+  {
+   "t": "en",
+   "inicio": 358.5
+  },
+  {
+   "t": "el",
+   "inicio": 358.8
+  },
+  {
+   "t": "número",
+   "inicio": 358.92
+  },
+  {
+   "t": "uno,",
+   "inicio": 359.18
+  },
+  {
+   "t": "y",
+   "inicio": 359.74
+  },
+  {
+   "t": "con",
+   "inicio": 359.88
+  },
+  {
+   "t": "Permission",
+   "inicio": 360.04
+  },
+  {
+   "t": "to",
+   "inicio": 360.46
+  },
+  {
+   "t": "Dance,",
+   "inicio": 360.68
+  },
+  {
+   "t": "que",
+   "inicio": 361.22
+  },
+  {
+   "t": "desplazó",
+   "inicio": 361.26
+  },
+  {
+   "t": "a",
+   "inicio": 361.74
+  },
+  {
+   "t": "su",
+   "inicio": 361.84
+  },
+  {
+   "t": "propia",
+   "inicio": 361.98
+  },
+  {
+   "t": "canción",
+   "inicio": 362.24
+  },
+  {
+   "t": "del",
+   "inicio": 362.66
+  },
+  {
+   "t": "primer",
+   "inicio": 362.9
+  },
+  {
+   "t": "puesto:",
+   "inicio": 363.26
+  },
+  {
+   "t": "BTS",
+   "inicio": 364.18
+  },
+  {
+   "t": "se",
+   "inicio": 364.48
+  },
+  {
+   "t": "sustituyó",
+   "inicio": 364.86
+  },
+  {
+   "t": "a",
+   "inicio": 365.44
+  },
+  {
+   "t": "sí",
+   "inicio": 365.6
+  },
+  {
+   "t": "mismo",
+   "inicio": 365.72
+  },
+  {
+   "t": "en",
+   "inicio": 366.1
+  },
+  {
+   "t": "lo",
+   "inicio": 366.26
+  },
+  {
+   "t": "más",
+   "inicio": 366.38
+  },
+  {
+   "t": "alto.",
+   "inicio": 366.7
+  },
+  {
+   "t": "Ese",
+   "inicio": 367.42
+  },
+  {
+   "t": "año",
+   "inicio": 367.68
+  },
+  {
+   "t": "acumularon",
+   "inicio": 368.12
+  },
+  {
+   "t": "doce",
+   "inicio": 368.68
+  },
+  {
+   "t": "semanas",
+   "inicio": 368.92
+  },
+  {
+   "t": "en",
+   "inicio": 369.3
+  },
+  {
+   "t": "el",
+   "inicio": 369.6
+  },
+  {
+   "t": "número",
+   "inicio": 369.72
+  },
+  {
+   "t": "uno",
+   "inicio": 369.92
+  },
+  {
+   "t": "y",
+   "inicio": 370.56
+  },
+  {
+   "t": "actuaron",
+   "inicio": 370.64
+  },
+  {
+   "t": "en",
+   "inicio": 371.02
+  },
+  {
+   "t": "la",
+   "inicio": 371.2
+  },
+  {
+   "t": "sede",
+   "inicio": 371.3
+  },
+  {
+   "t": "de",
+   "inicio": 371.56
+  },
+  {
+   "t": "la",
+   "inicio": 371.72
+  },
+  {
+   "t": "ONU",
+   "inicio": 371.82
+  },
+  {
+   "t": "como",
+   "inicio": 372.14
+  },
+  {
+   "t": "enviados",
+   "inicio": 372.36
+  },
+  {
+   "t": "especiales",
+   "inicio": 372.74
+  },
+  {
+   "t": "de",
+   "inicio": 373.5
+  },
+  {
+   "t": "Corea",
+   "inicio": 373.62
+  },
+  {
+   "t": "del",
+   "inicio": 373.96
+  },
+  {
+   "t": "Sur.",
+   "inicio": 374.1
+  },
+  {
+   "t": "El",
+   "inicio": 374.76
+  },
+  {
+   "t": "mundo",
+   "inicio": 374.9
+  },
+  {
+   "t": "entero",
+   "inicio": 375.18
+  },
+  {
+   "t": "cantaba",
+   "inicio": 375.58
+  },
+  {
+   "t": "en",
+   "inicio": 376.2
+  },
+  {
+   "t": "su",
+   "inicio": 376.34
+  },
+  {
+   "t": "idioma,",
+   "inicio": 376.46
+  },
+  {
+   "t": "aunque",
+   "inicio": 377.12
+  },
+  {
+   "t": "ellos",
+   "inicio": 377.34
+  },
+  {
+   "t": "cantaran",
+   "inicio": 377.68
+  },
+  {
+   "t": "en",
+   "inicio": 378.26
+  },
+  {
+   "t": "inglés.",
+   "inicio": 378.44
+  }
+ ],
+ "10-grammy-y-pausa": [
+  {
+   "t": "Quedaba",
+   "inicio": 379.22
+  },
+  {
+   "t": "una",
+   "inicio": 379.48
+  },
+  {
+   "t": "asignatura",
+   "inicio": 379.7
+  },
+  {
+   "t": "pendiente:",
+   "inicio": 380.26
+  },
+  {
+   "t": "los",
+   "inicio": 381.3
+  },
+  {
+   "t": "Grammy.",
+   "inicio": 381.48
+  },
+  {
+   "t": "BTS",
+   "inicio": 382.4
+  },
+  {
+   "t": "actuó",
+   "inicio": 382.8
+  },
+  {
+   "t": "en",
+   "inicio": 383.3
+  },
+  {
+   "t": "la",
+   "inicio": 383.4
+  },
+  {
+   "t": "gala",
+   "inicio": 383.5
+  },
+  {
+   "t": "tres",
+   "inicio": 383.68
+  },
+  {
+   "t": "años",
+   "inicio": 384.02
+  },
+  {
+   "t": "seguidos",
+   "inicio": 384.32
+  },
+  {
+   "t": "y",
+   "inicio": 384.76
+  },
+  {
+   "t": "acumuló",
+   "inicio": 385.16
+  },
+  {
+   "t": "cinco",
+   "inicio": 385.58
+  },
+  {
+   "t": "nominaciones,",
+   "inicio": 385.92
+  },
+  {
+   "t": "pero",
+   "inicio": 387.0
+  },
+  {
+   "t": "el",
+   "inicio": 387.16
+  },
+  {
+   "t": "premio",
+   "inicio": 387.32
+  },
+  {
+   "t": "nunca",
+   "inicio": 387.66
+  },
+  {
+   "t": "llegó.",
+   "inicio": 388.04
+  },
+  {
+   "t": "En",
+   "inicio": 389.04
+  },
+  {
+   "t": "junio",
+   "inicio": 389.26
+  },
+  {
+   "t": "de",
+   "inicio": 389.56
+  },
+  {
+   "t": "2022,",
+   "inicio": 389.66
+  },
+  {
+   "t": "tras",
+   "inicio": 390.72
+  },
+  {
+   "t": "publicar",
+   "inicio": 390.88
+  },
+  {
+   "t": "el",
+   "inicio": 391.36
+  },
+  {
+   "t": "álbum",
+   "inicio": 391.46
+  },
+  {
+   "t": "antológico",
+   "inicio": 391.66
+  },
+  {
+   "t": "Proof,",
+   "inicio": 392.3
+  },
+  {
+   "t": "anunciaron",
+   "inicio": 393.06
+  },
+  {
+   "t": "una",
+   "inicio": 393.54
+  },
+  {
+   "t": "pausa",
+   "inicio": 393.74
+  },
+  {
+   "t": "como",
+   "inicio": 394.08
+  },
+  {
+   "t": "grupo",
+   "inicio": 394.3
+  },
+  {
+   "t": "para",
+   "inicio": 394.6
+  },
+  {
+   "t": "centrarse",
+   "inicio": 394.86
+  },
+  {
+   "t": "en",
+   "inicio": 395.36
+  },
+  {
+   "t": "proyectos",
+   "inicio": 395.46
+  },
+  {
+   "t": "en",
+   "inicio": 395.96
+  },
+  {
+   "t": "solitario.",
+   "inicio": 396.08
+  },
+  {
+   "t": "Y",
+   "inicio": 397.02
+  },
+  {
+   "t": "en",
+   "inicio": 397.12
+  },
+  {
+   "t": "octubre",
+   "inicio": 397.2
+  },
+  {
+   "t": "llegó",
+   "inicio": 397.86
+  },
+  {
+   "t": "la",
+   "inicio": 398.0
+  },
+  {
+   "t": "noticia",
+   "inicio": 398.16
+  },
+  {
+   "t": "que",
+   "inicio": 398.52
+  },
+  {
+   "t": "los",
+   "inicio": 398.7
+  },
+  {
+   "t": "fans",
+   "inicio": 398.86
+  },
+  {
+   "t": "temían:",
+   "inicio": 399.12
+  },
+  {
+   "t": "los",
+   "inicio": 400.1
+  },
+  {
+   "t": "siete",
+   "inicio": 400.22
+  },
+  {
+   "t": "cumplirían",
+   "inicio": 400.54
+  },
+  {
+   "t": "el",
+   "inicio": 401.12
+  },
+  {
+   "t": "servicio",
+   "inicio": 401.26
+  },
+  {
+   "t": "militar",
+   "inicio": 401.66
+  },
+  {
+   "t": "obligatorio",
+   "inicio": 402.06
+  },
+  {
+   "t": "de",
+   "inicio": 402.62
+  },
+  {
+   "t": "Corea",
+   "inicio": 402.8
+  },
+  {
+   "t": "del",
+   "inicio": 403.14
+  },
+  {
+   "t": "Sur,",
+   "inicio": 403.28
+  },
+  {
+   "t": "sin",
+   "inicio": 403.96
+  },
+  {
+   "t": "exención.",
+   "inicio": 404.16
+  },
+  {
+   "t": "Jin",
+   "inicio": 405.3
+  },
+  {
+   "t": "fue",
+   "inicio": 405.58
+  },
+  {
+   "t": "el",
+   "inicio": 405.82
+  },
+  {
+   "t": "primero",
+   "inicio": 405.94
+  },
+  {
+   "t": "en",
+   "inicio": 406.24
+  },
+  {
+   "t": "alistarse,",
+   "inicio": 406.42
+  },
+  {
+   "t": "en",
+   "inicio": 406.92
+  },
+  {
+   "t": "diciembre",
+   "inicio": 407.38
+  },
+  {
+   "t": "de",
+   "inicio": 407.8
+  },
+  {
+   "t": "2022.",
+   "inicio": 407.96
+  },
+  {
+   "t": "Para",
+   "inicio": 409.28
+  },
+  {
+   "t": "muchos,",
+   "inicio": 409.48
+  },
+  {
+   "t": "era",
+   "inicio": 410.08
+  },
+  {
+   "t": "el",
+   "inicio": 410.3
+  },
+  {
+   "t": "principio",
+   "inicio": 410.42
+  },
+  {
+   "t": "del",
+   "inicio": 410.88
+  },
+  {
+   "t": "fin.",
+   "inicio": 411.18
+  },
+  {
+   "t": "Pero",
+   "inicio": 411.38
+  },
+  {
+   "t": "BTS",
+   "inicio": 412.04
+  },
+  {
+   "t": "lo",
+   "inicio": 412.44
+  },
+  {
+   "t": "convirtió",
+   "inicio": 412.74
+  },
+  {
+   "t": "en",
+   "inicio": 413.22
+  },
+  {
+   "t": "un",
+   "inicio": 413.34
+  },
+  {
+   "t": "capítulo",
+   "inicio": 413.44
+  },
+  {
+   "t": "nuevo:",
+   "inicio": 413.94
+  },
+  {
+   "t": "mientras",
+   "inicio": 414.66
+  },
+  {
+   "t": "unos",
+   "inicio": 415.02
+  },
+  {
+   "t": "servían,",
+   "inicio": 415.26
+  },
+  {
+   "t": "otros",
+   "inicio": 416.14
+  },
+  {
+   "t": "brillaban",
+   "inicio": 416.34
+  },
+  {
+   "t": "en",
+   "inicio": 416.94
+  },
+  {
+   "t": "solitario.",
+   "inicio": 417.1
+  }
+ ],
+ "11-servicio-y-solistas": [
+  {
+   "t": "Entre",
+   "inicio": 417.9
+  },
+  {
+   "t": "2022",
+   "inicio": 418.14
+  },
+  {
+   "t": "y",
+   "inicio": 418.72
+  },
+  {
+   "t": "2025,",
+   "inicio": 419.26
+  },
+  {
+   "t": "el",
+   "inicio": 420.46
+  },
+  {
+   "t": "llamado",
+   "inicio": 420.64
+  },
+  {
+   "t": "Capítulo",
+   "inicio": 420.92
+  },
+  {
+   "t": "2",
+   "inicio": 421.52
+  },
+  {
+   "t": "fue",
+   "inicio": 421.8
+  },
+  {
+   "t": "un",
+   "inicio": 422.24
+  },
+  {
+   "t": "desfile",
+   "inicio": 422.38
+  },
+  {
+   "t": "de",
+   "inicio": 422.78
+  },
+  {
+   "t": "éxitos",
+   "inicio": 422.96
+  },
+  {
+   "t": "individuales.",
+   "inicio": 423.34
+  },
+  {
+   "t": "Jimin",
+   "inicio": 424.56
+  },
+  {
+   "t": "se",
+   "inicio": 424.9
+  },
+  {
+   "t": "convirtió",
+   "inicio": 425.14
+  },
+  {
+   "t": "en",
+   "inicio": 425.56
+  },
+  {
+   "t": "el",
+   "inicio": 425.66
+  },
+  {
+   "t": "primer",
+   "inicio": 425.76
+  },
+  {
+   "t": "solista",
+   "inicio": 426.08
+  },
+  {
+   "t": "surcoreano",
+   "inicio": 426.58
+  },
+  {
+   "t": "en",
+   "inicio": 427.18
+  },
+  {
+   "t": "llegar",
+   "inicio": 427.38
+  },
+  {
+   "t": "al",
+   "inicio": 427.56
+  },
+  {
+   "t": "número",
+   "inicio": 427.76
+  },
+  {
+   "t": "uno",
+   "inicio": 428.0
+  },
+  {
+   "t": "del",
+   "inicio": 428.34
+  },
+  {
+   "t": "Hot",
+   "inicio": 428.5
+  },
+  {
+   "t": "100",
+   "inicio": 428.74
+  },
+  {
+   "t": "con",
+   "inicio": 429.02
+  },
+  {
+   "t": "Like",
+   "inicio": 429.3
+  },
+  {
+   "t": "Crazy.",
+   "inicio": 429.58
+  },
+  {
+   "t": "Jung",
+   "inicio": 430.46
+  },
+  {
+   "t": "Kook",
+   "inicio": 430.67
+  },
+  {
+   "t": "lo",
+   "inicio": 430.88
+  },
+  {
+   "t": "repitió",
+   "inicio": 431.26
+  },
+  {
+   "t": "con",
+   "inicio": 431.7
+  },
+  {
+   "t": "Seven.",
+   "inicio": 431.9
+  },
+  {
+   "t": "Cuatro",
+   "inicio": 432.74
+  },
+  {
+   "t": "álbumes",
+   "inicio": 433.1
+  },
+  {
+   "t": "en",
+   "inicio": 433.56
+  },
+  {
+   "t": "solitario",
+   "inicio": 433.66
+  },
+  {
+   "t": "debutaron",
+   "inicio": 434.18
+  },
+  {
+   "t": "en",
+   "inicio": 434.64
+  },
+  {
+   "t": "el",
+   "inicio": 434.8
+  },
+  {
+   "t": "número",
+   "inicio": 434.92
+  },
+  {
+   "t": "dos",
+   "inicio": 435.16
+  },
+  {
+   "t": "de",
+   "inicio": 435.48
+  },
+  {
+   "t": "Estados",
+   "inicio": 435.62
+  },
+  {
+   "t": "Unidos",
+   "inicio": 435.84
+  },
+  {
+   "t": "el",
+   "inicio": 436.3
+  },
+  {
+   "t": "mismo",
+   "inicio": 436.6
+  },
+  {
+   "t": "año,",
+   "inicio": 436.94
+  },
+  {
+   "t": "y",
+   "inicio": 437.64
+  },
+  {
+   "t": "cada",
+   "inicio": 437.84
+  },
+  {
+   "t": "miembro",
+   "inicio": 438.08
+  },
+  {
+   "t": "mostró",
+   "inicio": 438.48
+  },
+  {
+   "t": "una",
+   "inicio": 438.88
+  },
+  {
+   "t": "identidad",
+   "inicio": 439.02
+  },
+  {
+   "t": "propia:",
+   "inicio": 439.52
+  },
+  {
+   "t": "el",
+   "inicio": 439.86
+  },
+  {
+   "t": "rap",
+   "inicio": 440.52
+  },
+  {
+   "t": "de",
+   "inicio": 440.76
+  },
+  {
+   "t": "Agust",
+   "inicio": 440.94
+  },
+  {
+   "t": "D,",
+   "inicio": 441.38
+  },
+  {
+   "t": "la",
+   "inicio": 441.82
+  },
+  {
+   "t": "introspección",
+   "inicio": 441.92
+  },
+  {
+   "t": "de",
+   "inicio": 442.52
+  },
+  {
+   "t": "RM,",
+   "inicio": 442.72
+  },
+  {
+   "t": "el",
+   "inicio": 443.62
+  },
+  {
+   "t": "baile",
+   "inicio": 443.72
+  },
+  {
+   "t": "de",
+   "inicio": 444.04
+  },
+  {
+   "t": "j-hope,",
+   "inicio": 444.2
+  },
+  {
+   "t": "la",
+   "inicio": 445.1
+  },
+  {
+   "t": "elegancia",
+   "inicio": 445.2
+  },
+  {
+   "t": "de",
+   "inicio": 445.7
+  },
+  {
+   "t": "V,",
+   "inicio": 445.88
+  },
+  {
+   "t": "la",
+   "inicio": 446.52
+  },
+  {
+   "t": "voz",
+   "inicio": 446.66
+  },
+  {
+   "t": "de",
+   "inicio": 446.96
+  },
+  {
+   "t": "Jin.",
+   "inicio": 447.12
+  },
+  {
+   "t": "Uno",
+   "inicio": 447.9
+  },
+  {
+   "t": "a",
+   "inicio": 448.18
+  },
+  {
+   "t": "uno",
+   "inicio": 448.36
+  },
+  {
+   "t": "fueron",
+   "inicio": 448.54
+  },
+  {
+   "t": "completando",
+   "inicio": 448.8
+  },
+  {
+   "t": "el",
+   "inicio": 449.4
+  },
+  {
+   "t": "servicio",
+   "inicio": 449.52
+  },
+  {
+   "t": "militar,",
+   "inicio": 449.88
+  },
+  {
+   "t": "y",
+   "inicio": 450.58
+  },
+  {
+   "t": "el",
+   "inicio": 450.78
+  },
+  {
+   "t": "21",
+   "inicio": 450.88
+  },
+  {
+   "t": "de",
+   "inicio": 451.2
+  },
+  {
+   "t": "junio",
+   "inicio": 451.42
+  },
+  {
+   "t": "de",
+   "inicio": 451.74
+  },
+  {
+   "t": "2025,",
+   "inicio": 451.84
+  },
+  {
+   "t": "con",
+   "inicio": 453.0
+  },
+  {
+   "t": "la",
+   "inicio": 453.14
+  },
+  {
+   "t": "baja",
+   "inicio": 453.28
+  },
+  {
+   "t": "de",
+   "inicio": 453.5
+  },
+  {
+   "t": "Suga,",
+   "inicio": 453.64
+  },
+  {
+   "t": "los",
+   "inicio": 454.36
+  },
+  {
+   "t": "siete",
+   "inicio": 454.46
+  },
+  {
+   "t": "quedaron",
+   "inicio": 454.82
+  },
+  {
+   "t": "libres.",
+   "inicio": 455.28
+  },
+  {
+   "t": "La",
+   "inicio": 456.16
+  },
+  {
+   "t": "cuenta",
+   "inicio": 456.3
+  },
+  {
+   "t": "atrás",
+   "inicio": 456.6
+  },
+  {
+   "t": "para",
+   "inicio": 456.96
+  },
+  {
+   "t": "el",
+   "inicio": 457.16
+  },
+  {
+   "t": "regreso",
+   "inicio": 457.26
+  },
+  {
+   "t": "había",
+   "inicio": 457.64
+  },
+  {
+   "t": "empezado.",
+   "inicio": 458.12
+  }
+ ],
+ "12-regreso-arirang": [
+  {
+   "t": "En",
+   "inicio": 459.02
+  },
+  {
+   "t": "julio",
+   "inicio": 459.14
+  },
+  {
+   "t": "de",
+   "inicio": 459.46
+  },
+  {
+   "t": "2025",
+   "inicio": 459.58
+  },
+  {
+   "t": "se",
+   "inicio": 460.62
+  },
+  {
+   "t": "reunieron",
+   "inicio": 460.94
+  },
+  {
+   "t": "para",
+   "inicio": 461.32
+  },
+  {
+   "t": "trabajar",
+   "inicio": 461.52
+  },
+  {
+   "t": "en",
+   "inicio": 461.92
+  },
+  {
+   "t": "música",
+   "inicio": 462.1
+  },
+  {
+   "t": "nueva,",
+   "inicio": 462.38
+  },
+  {
+   "t": "y",
+   "inicio": 463.14
+  },
+  {
+   "t": "el",
+   "inicio": 463.3
+  },
+  {
+   "t": "20",
+   "inicio": 463.42
+  },
+  {
+   "t": "de",
+   "inicio": 463.66
+  },
+  {
+   "t": "marzo",
+   "inicio": 463.84
+  },
+  {
+   "t": "de",
+   "inicio": 464.14
+  },
+  {
+   "t": "2026",
+   "inicio": 464.28
+  },
+  {
+   "t": "publicaron",
+   "inicio": 465.38
+  },
+  {
+   "t": "Arirang,",
+   "inicio": 465.94
+  },
+  {
+   "t": "su",
+   "inicio": 466.54
+  },
+  {
+   "t": "primer",
+   "inicio": 467.1
+  },
+  {
+   "t": "álbum",
+   "inicio": 467.46
+  },
+  {
+   "t": "de",
+   "inicio": 467.78
+  },
+  {
+   "t": "estudio",
+   "inicio": 467.96
+  },
+  {
+   "t": "en",
+   "inicio": 468.24
+  },
+  {
+   "t": "seis",
+   "inicio": 468.48
+  },
+  {
+   "t": "años,",
+   "inicio": 468.78
+  },
+  {
+   "t": "con",
+   "inicio": 469.48
+  },
+  {
+   "t": "catorce",
+   "inicio": 469.66
+  },
+  {
+   "t": "canciones.",
+   "inicio": 470.2
+  },
+  {
+   "t": "El",
+   "inicio": 471.42
+  },
+  {
+   "t": "resultado",
+   "inicio": 471.56
+  },
+  {
+   "t": "superó",
+   "inicio": 472.02
+  },
+  {
+   "t": "todo",
+   "inicio": 472.5
+  },
+  {
+   "t": "lo",
+   "inicio": 472.86
+  },
+  {
+   "t": "anterior:",
+   "inicio": 473.06
+  },
+  {
+   "t": "número",
+   "inicio": 473.86
+  },
+  {
+   "t": "uno",
+   "inicio": 474.28
+  },
+  {
+   "t": "en",
+   "inicio": 474.5
+  },
+  {
+   "t": "Estados",
+   "inicio": 474.62
+  },
+  {
+   "t": "Unidos",
+   "inicio": 474.82
+  },
+  {
+   "t": "con",
+   "inicio": 475.26
+  },
+  {
+   "t": "seiscientas",
+   "inicio": 475.54
+  },
+  {
+   "t": "cuarenta",
+   "inicio": 476.74
+  },
+  {
+   "t": "y",
+   "inicio": 476.87
+  },
+  {
+   "t": "una",
+   "inicio": 476.935
+  },
+  {
+   "t": "mil",
+   "inicio": 476.968
+  },
+  {
+   "t": "unidades,",
+   "inicio": 477.0
+  },
+  {
+   "t": "cuatro",
+   "inicio": 477.94
+  },
+  {
+   "t": "millones",
+   "inicio": 478.28
+  },
+  {
+   "t": "ciento",
+   "inicio": 479.3
+  },
+  {
+   "t": "setenta",
+   "inicio": 479.53
+  },
+  {
+   "t": "mil",
+   "inicio": 479.645
+  },
+  {
+   "t": "copias",
+   "inicio": 479.76
+  },
+  {
+   "t": "en",
+   "inicio": 480.1
+  },
+  {
+   "t": "su",
+   "inicio": 480.26
+  },
+  {
+   "t": "primera",
+   "inicio": 480.42
+  },
+  {
+   "t": "semana",
+   "inicio": 480.74
+  },
+  {
+   "t": "en",
+   "inicio": 481.12
+  },
+  {
+   "t": "Corea,",
+   "inicio": 481.32
+  },
+  {
+   "t": "y",
+   "inicio": 482.1
+  },
+  {
+   "t": "su",
+   "inicio": 482.18
+  },
+  {
+   "t": "séptima",
+   "inicio": 482.3
+  },
+  {
+   "t": "canción",
+   "inicio": 482.76
+  },
+  {
+   "t": "en",
+   "inicio": 483.1
+  },
+  {
+   "t": "el",
+   "inicio": 483.44
+  },
+  {
+   "t": "número",
+   "inicio": 483.56
+  },
+  {
+   "t": "uno",
+   "inicio": 483.78
+  },
+  {
+   "t": "del",
+   "inicio": 484.12
+  },
+  {
+   "t": "Hot",
+   "inicio": 484.28
+  },
+  {
+   "t": "100,",
+   "inicio": 484.54
+  },
+  {
+   "t": "Swim.",
+   "inicio": 485.2
+  },
+  {
+   "t": "Al",
+   "inicio": 486.26
+  },
+  {
+   "t": "día",
+   "inicio": 486.46
+  },
+  {
+   "t": "siguiente",
+   "inicio": 486.62
+  },
+  {
+   "t": "ofrecieron",
+   "inicio": 487.46
+  },
+  {
+   "t": "un",
+   "inicio": 487.82
+  },
+  {
+   "t": "concierto",
+   "inicio": 487.94
+  },
+  {
+   "t": "gratuito",
+   "inicio": 488.32
+  },
+  {
+   "t": "en",
+   "inicio": 488.84
+  },
+  {
+   "t": "la",
+   "inicio": 489.0
+  },
+  {
+   "t": "plaza",
+   "inicio": 489.1
+  },
+  {
+   "t": "Gwanghwamun",
+   "inicio": 489.34
+  },
+  {
+   "t": "de",
+   "inicio": 490.04
+  },
+  {
+   "t": "Seúl,",
+   "inicio": 490.18
+  },
+  {
+   "t": "retransmitido",
+   "inicio": 490.86
+  },
+  {
+   "t": "por",
+   "inicio": 491.46
+  },
+  {
+   "t": "Netflix",
+   "inicio": 491.66
+  },
+  {
+   "t": "a",
+   "inicio": 492.04
+  },
+  {
+   "t": "todo",
+   "inicio": 492.34
+  },
+  {
+   "t": "el",
+   "inicio": 492.68
+  },
+  {
+   "t": "planeta.",
+   "inicio": 492.86
+  },
+  {
+   "t": "Y",
+   "inicio": 493.16
+  },
+  {
+   "t": "en",
+   "inicio": 493.84
+  },
+  {
+   "t": "abril",
+   "inicio": 493.94
+  },
+  {
+   "t": "arrancó",
+   "inicio": 494.5
+  },
+  {
+   "t": "su",
+   "inicio": 494.92
+  },
+  {
+   "t": "gira",
+   "inicio": 495.04
+  },
+  {
+   "t": "mundial",
+   "inicio": 495.26
+  },
+  {
+   "t": "de",
+   "inicio": 495.58
+  },
+  {
+   "t": "estadios,",
+   "inicio": 495.88
+  },
+  {
+   "t": "que",
+   "inicio": 496.58
+  },
+  {
+   "t": "en",
+   "inicio": 496.74
+  },
+  {
+   "t": "diciembre",
+   "inicio": 496.86
+  },
+  {
+   "t": "de",
+   "inicio": 497.24
+  },
+  {
+   "t": "2026",
+   "inicio": 497.38
+  },
+  {
+   "t": "sigue",
+   "inicio": 498.56
+  },
+  {
+   "t": "recorriendo",
+   "inicio": 498.8
+  },
+  {
+   "t": "Asia",
+   "inicio": 499.34
+  },
+  {
+   "t": "rumbo",
+   "inicio": 499.64
+  },
+  {
+   "t": "a",
+   "inicio": 500.02
+  },
+  {
+   "t": "su",
+   "inicio": 500.12
+  },
+  {
+   "t": "cierre",
+   "inicio": 500.2
+  },
+  {
+   "t": "en",
+   "inicio": 500.56
+  },
+  {
+   "t": "Tokio",
+   "inicio": 500.7
+  },
+  {
+   "t": "en",
+   "inicio": 501.06
+  },
+  {
+   "t": "2027.",
+   "inicio": 501.28
+  }
+ ],
+ "13-cierre": [
+  {
+   "t": "Los",
+   "inicio": 502.58
+  },
+  {
+   "t": "números",
+   "inicio": 502.72
+  },
+  {
+   "t": "finales",
+   "inicio": 503.0
+  },
+  {
+   "t": "impresionan:",
+   "inicio": 503.56
+  },
+  {
+   "t": "más",
+   "inicio": 504.74
+  },
+  {
+   "t": "de",
+   "inicio": 504.94
+  },
+  {
+   "t": "cuarenta",
+   "inicio": 505.06
+  },
+  {
+   "t": "millones",
+   "inicio": 505.44
+  },
+  {
+   "t": "de",
+   "inicio": 505.9
+  },
+  {
+   "t": "álbumes",
+   "inicio": 506.24
+  },
+  {
+   "t": "vendidos",
+   "inicio": 506.6
+  },
+  {
+   "t": "solo",
+   "inicio": 507.02
+  },
+  {
+   "t": "en",
+   "inicio": 507.44
+  },
+  {
+   "t": "Corea",
+   "inicio": 507.62
+  },
+  {
+   "t": "hasta",
+   "inicio": 507.96
+  },
+  {
+   "t": "2023,",
+   "inicio": 508.28
+  },
+  {
+   "t": "decenas",
+   "inicio": 509.68
+  },
+  {
+   "t": "de",
+   "inicio": 510.24
+  },
+  {
+   "t": "récords",
+   "inicio": 510.44
+  },
+  {
+   "t": "Guinness,",
+   "inicio": 510.72
+  },
+  {
+   "t": "estadios",
+   "inicio": 511.54
+  },
+  {
+   "t": "agotados",
+   "inicio": 511.98
+  },
+  {
+   "t": "en",
+   "inicio": 512.48
+  },
+  {
+   "t": "tres",
+   "inicio": 512.72
+  },
+  {
+   "t": "continentes",
+   "inicio": 512.92
+  },
+  {
+   "t": "y",
+   "inicio": 513.94
+  },
+  {
+   "t": "un",
+   "inicio": 514.1
+  },
+  {
+   "t": "impacto",
+   "inicio": 514.2
+  },
+  {
+   "t": "económico",
+   "inicio": 514.54
+  },
+  {
+   "t": "que",
+   "inicio": 515.16
+  },
+  {
+   "t": "Corea",
+   "inicio": 515.32
+  },
+  {
+   "t": "cifra",
+   "inicio": 515.62
+  },
+  {
+   "t": "en",
+   "inicio": 516.02
+  },
+  {
+   "t": "miles",
+   "inicio": 516.26
+  },
+  {
+   "t": "de",
+   "inicio": 516.62
+  },
+  {
+   "t": "millones",
+   "inicio": 516.86
+  },
+  {
+   "t": "de",
+   "inicio": 517.22
+  },
+  {
+   "t": "dólares",
+   "inicio": 517.42
+  },
+  {
+   "t": "al",
+   "inicio": 517.66
+  },
+  {
+   "t": "año.",
+   "inicio": 517.96
+  },
+  {
+   "t": "Pero",
+   "inicio": 518.68
+  },
+  {
+   "t": "la",
+   "inicio": 518.88
+  },
+  {
+   "t": "historia",
+   "inicio": 519.02
+  },
+  {
+   "t": "de",
+   "inicio": 519.26
+  },
+  {
+   "t": "BTS",
+   "inicio": 519.48
+  },
+  {
+   "t": "no",
+   "inicio": 519.82
+  },
+  {
+   "t": "es",
+   "inicio": 520.28
+  },
+  {
+   "t": "solo",
+   "inicio": 520.4
+  },
+  {
+   "t": "una",
+   "inicio": 520.56
+  },
+  {
+   "t": "lista",
+   "inicio": 520.74
+  },
+  {
+   "t": "de",
+   "inicio": 521.04
+  },
+  {
+   "t": "récords.",
+   "inicio": 521.22
+  },
+  {
+   "t": "Es",
+   "inicio": 521.5
+  },
+  {
+   "t": "la",
+   "inicio": 522.18
+  },
+  {
+   "t": "prueba",
+   "inicio": 522.3
+  },
+  {
+   "t": "de",
+   "inicio": 522.5
+  },
+  {
+   "t": "que",
+   "inicio": 522.7
+  },
+  {
+   "t": "siete",
+   "inicio": 522.84
+  },
+  {
+   "t": "chicos",
+   "inicio": 523.16
+  },
+  {
+   "t": "de",
+   "inicio": 523.54
+  },
+  {
+   "t": "una",
+   "inicio": 523.74
+  },
+  {
+   "t": "agencia",
+   "inicio": 523.88
+  },
+  {
+   "t": "pequeña,",
+   "inicio": 524.24
+  },
+  {
+   "t": "que",
+   "inicio": 525.08
+  },
+  {
+   "t": "en",
+   "inicio": 525.14
+  },
+  {
+   "t": "2013",
+   "inicio": 525.24
+  },
+  {
+   "t": "vendieron",
+   "inicio": 525.94
+  },
+  {
+   "t": "veinticuatro",
+   "inicio": 526.24
+  },
+  {
+   "t": "mil",
+   "inicio": 526.58
+  },
+  {
+   "t": "copias,",
+   "inicio": 527.18
+  },
+  {
+   "t": "pudieron",
+   "inicio": 528.0
+  },
+  {
+   "t": "cambiar",
+   "inicio": 528.28
+  },
+  {
+   "t": "la",
+   "inicio": 528.58
+  },
+  {
+   "t": "industria",
+   "inicio": 528.8
+  },
+  {
+   "t": "global",
+   "inicio": 529.22
+  },
+  {
+   "t": "hablando",
+   "inicio": 529.54
+  },
+  {
+   "t": "de",
+   "inicio": 529.98
+  },
+  {
+   "t": "salud",
+   "inicio": 530.2
+  },
+  {
+   "t": "mental,",
+   "inicio": 530.46
+  },
+  {
+   "t": "de",
+   "inicio": 531.28
+  },
+  {
+   "t": "juventud",
+   "inicio": 531.36
+  },
+  {
+   "t": "y",
+   "inicio": 531.96
+  },
+  {
+   "t": "de",
+   "inicio": 532.26
+  },
+  {
+   "t": "amor",
+   "inicio": 532.36
+  },
+  {
+   "t": "propio.",
+   "inicio": 532.62
+  },
+  {
+   "t": "De",
+   "inicio": 533.54
+  },
+  {
+   "t": "un",
+   "inicio": 533.74
+  },
+  {
+   "t": "sótano",
+   "inicio": 533.9
+  },
+  {
+   "t": "de",
+   "inicio": 534.28
+  },
+  {
+   "t": "Seúl",
+   "inicio": 534.44
+  },
+  {
+   "t": "a",
+   "inicio": 534.74
+  },
+  {
+   "t": "la",
+   "inicio": 535.04
+  },
+  {
+   "t": "ONU.",
+   "inicio": 535.14
+  },
+  {
+   "t": "De",
+   "inicio": 535.8
+  },
+  {
+   "t": "No",
+   "inicio": 535.98
+  },
+  {
+   "t": "More",
+   "inicio": 536.26
+  },
+  {
+   "t": "Dream",
+   "inicio": 536.44
+  },
+  {
+   "t": "a",
+   "inicio": 536.78
+  },
+  {
+   "t": "Arirang.",
+   "inicio": 537.1
+  },
+  {
+   "t": "Eso",
+   "inicio": 538.02
+  },
+  {
+   "t": "es",
+   "inicio": 538.38
+  },
+  {
+   "t": "BTS.",
+   "inicio": 538.8
+  },
+  {
+   "t": "Y",
+   "inicio": 539.84
+  },
+  {
+   "t": "esto,",
+   "inicio": 540.02
+  },
+  {
+   "t": "apenas",
+   "inicio": 540.32
+  },
+  {
+   "t": "comienza.",
+   "inicio": 540.98
+  }
+ ]
+}
