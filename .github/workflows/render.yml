@@ -49,7 +49,7 @@ jobs:
           mkdir -p verificacion
           ffmpeg -y -ss 30 -i out/video.mp4 -frames:v 1 verificacion/fotograma-30s.jpg
           ffmpeg -y -ss 300 -i out/video.mp4 -frames:v 1 verificacion/fotograma-300s.jpg
-          ffmpeg -y -ss 600 -i out/video.mp4 -frames:v 1 verificacion/fotograma-600s.jpg
+          ffmpeg -y -ss 500 -i out/video.mp4 -frames:v 1 verificacion/fotograma-500s.jpg
 
       - name: Subir verificacion
         uses: actions/upload-artifact@v4
